@@ -1,18 +1,5 @@
 [
   {
-    "id": "40a59a1ebba806db",
-    "detected_at": "2026-06-14T14:39:49+00:00",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcExsenhYQ1RFQkFPMTNqZ0ZZanBTVkpsS1h3LUxScjNURlVibjlsc0VrWnFaYVFTVXEtRnBGTFpHU2dZOHlMcWFyZThoaFlIbmRqZTBOUVcwUkhnYWxYUlBlVWcydEFHNFhiVUx2Vnh6ZmJuQXd4dVZSSWJScFFyVGFnVDhvdHlsbzQ2TGVybWJMWVBWcWZZQWZjSDIydXI3dDZhaHAwaENTNXNYUWx2LUxTa2RVYXpDWUNYMGk0VTB2UzVrdFVXT3gwREtKbUZtSUk0VHVWbGdGRDc0U0phWWRnNlIzbGV4Z0RxSThTanBZejNkS2RwUjJJMjJZbzRnVEF4cktPUnlhN1U1V1lzZ2lCVjNVZzl2?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "es",
-    "title": "Urretxu municipality promotes Camino Ignaciano at Madrid Fitur tourism fair",
-    "summary_en": "The Urretxu (Gipuzkoa) town council participated in Fitur, Spain's major annual tourism fair, to present the Camino Ignaciano as a quality inland tourism destination. No new route or practical planning information is included.",
-    "relevance": 18,
-    "is_new": false
-  },
-  {
     "id": "28481bc64a42cf8c",
     "detected_at": "2026-06-14T14:39:49+00:00",
     "source_name": "Google News — \"Camino Ignaciano\" (ES)",
@@ -7490,6 +7477,21 @@
     "notify": "quiet",
     "stage": 26,
     "stage_end": "Montserrat",
+    "is_new": false
+  },
+  {
+    "id": "0b6254c2847bdd05",
+    "detected_at": "2026-11-29T15:35:42+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre: tender for 4 contracts to pipe irrigation ditches on 6,463 ha in seven municipalities",
+    "summary_en": "Segre reports a tender for 4 contracts to pipe irrigation ditches and install pressurised irrigation on 6,463 ha across seven municipalities, launched 20 days before the community's elections. Irrigation infrastructure news; no bearing on harvest timing, fire risk or the route.",
+    "source_text": "Lanza 4 contratos para entubar acequias y poner riego a presión en 6.463 ha de siete municipios. El concurso sale a 20 días de las elecciones de la comunidad",
+    "relevance": 4,
+    "notify": "quiet",
     "is_new": true
   }
 ]

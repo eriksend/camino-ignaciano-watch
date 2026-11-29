@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "weight": 1.4,
+    "notify": "quiet",
+    "text": "Lanza 4 contratos para entubar acequias y poner riego a presión en 6.463 ha de siete municipios. El concurso sale a 20 días de las elecciones de la comunidad"
+  }
+]
