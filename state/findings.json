@@ -1,31 +1,5 @@
 [
   {
-    "id": "1c929eac4c73bb89",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Camino Ignaciano — Home (EN)",
-    "url": "https://caminoignaciano.org/en/",
-    "region": "whole",
-    "tier": "official",
-    "lang": "en",
-    "title": "Camino Ignaciano Official Homepage — English Landing Page",
-    "summary_en": "The English official homepage describes the Camino Ignaciano as a recreation of Ignatius of Loyola's 1522 journey from Loyola to Manresa. It contains a countdown timer and links to preparation tips and stage resources.",
-    "relevance": 21,
-    "is_new": false
-  },
-  {
-    "id": "cca14601dc17f417",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Camino Ignaciano — Alojamiento (accommodation list)",
-    "url": "https://caminoignaciano.org/alojamiento/",
-    "region": "whole",
-    "tier": "official",
-    "lang": "es",
-    "title": "Official Camino Ignaciano Accommodation List — Hostels, Pensions, and Town Halls",
-    "summary_en": "The official accommodation page lists lodging options alphabetically by town across Euskadi, La Rioja, Navarre, Aragón, and Catalunya, including pilgrim hostels (refugios), rural houses, pensions, hotels, and town halls offering emergency shelter. Each entry includes address and phone number for direct booking.",
-    "relevance": 100,
-    "is_new": false
-  },
-  {
     "id": "8e7a145085944383",
     "detected_at": "2026-06-17T14:44:35+00:00",
     "source_name": "Camino Ignaciano — Aspectos prácticos",
@@ -7431,7 +7405,7 @@
     "notify": "quiet",
     "publisher": "El Comercio",
     "publisher_url": "https://www.elcomercio.es",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "916b7c238df30c20",
@@ -7448,7 +7422,7 @@
     "notify": "quiet",
     "publisher": "Govern.cat",
     "publisher_url": "https://govern.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "c928e1d9a751331a",
@@ -7465,7 +7439,7 @@
     "notify": "quiet",
     "publisher": "Ràdio Tàrrega",
     "publisher_url": "https://radiotarrega.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "e095aea204adf753",
@@ -7482,7 +7456,7 @@
     "notify": "quiet",
     "publisher": "El Temps - Setmanari de política i cultura",
     "publisher_url": "https://www.eltemps.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "262345cf8e23483e",
@@ -7499,7 +7473,7 @@
     "notify": "quiet",
     "publisher": "3Cat",
     "publisher_url": "https://www.3cat.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "269233f0bd5658da",
@@ -7513,6 +7487,40 @@
     "summary_en": "Regió7 reports Manresa's Sant Ignasi festivities approaching their culmination. Old item (feed date 2024-07-28) resurfaced; July festival, not relevant to a spring walk.",
     "source_text": "La celebració a Manresa de les festes de Sant Ignasi s'acosta al punt culminant - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNWThZWmZpSDhUV05SUlJ4Ny1ZZy13S2NJY0kzY1FZVFF6ZWF3WmFvbHpVUW81cm9scG95Ym14eWhzNFd5Sy1LTXI1dmVOSU84clgxOHVFVkEyU0xGYUN3c2dzVG5rWHoteXhrWXhwVkJtVDViVDIxT0paSjF0QklsMUExbF9qRGVfa2FsSHVWR3VlMmVnb0HSAZsBQVVfeXFMTTlVUEZpRHk2LUlKYTJYSmtiNU4taDUtRGE2eWpWcGxxMldQSmtrVnAwMnFEVWV2R2lnaGVXd1pQV3NRYVZGR3MwN1M0V0dIYWlsZUZPUUFWU2xyT2UyaXQ3MWtlMDU1aXFSek9DMVJVMXluTkhYelBsbmZRUjVRaFd5Q25zcjNlaFBRQUQwZVgwTURCOGVHQ3N6TUE?oc=5\" target=\"_blank\">La celebració a Manresa de les festes de Sant Ignasi s'acosta al punt culminant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2024-07-28)",
     "relevance": 2,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "is_new": false
+  },
+  {
+    "id": "b2942c43a6df15ff",
+    "detected_at": "2026-12-01T15:36:43+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHd6X3drUXAyUEFhLVg5ZjVNejViWS1qaGxOVE5CWHh4bUVIaVRqdXo0U0dQb2xaZF9lczVFNDIwaHlYYS1TV1VycVp4SXhWc3RsaWdoeF92YWRXRDZqcUVlMUI0ZGJQZG8ySGc3ZkVnTHY2YS1LU21IMmdsYVJKVG9pdUY5MUVSbFRoNGxfTW5NbGFL?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Old 3Cat TV piece: Montserrat as the last stage before Manresa (Jan 2025)",
+    "summary_en": "3Cat's Telenotícies ran a segment on Montserrat as the final stage of the Camí Ignasià before arriving in Manresa. The feed dates it 2025-01-11, so this is a stale resurfacing of an old piece, not news.",
+    "source_text": "Telenotícies - Montserrat és l'última etapa, abans d'arribar a Manresa, del Camí Ignasià - 3Cat\n<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHd6X3drUXAyUEFhLVg5ZjVNejViWS1qaGxOVE5CWHh4bUVIaVRqdXo0U0dQb2xaZF9lczVFNDIwaHlYYS1TV1VycVp4SXhWc3RsaWdoeF92YWRXRDZqcUVlMUI0ZGJQZG8ySGc3ZkVnTHY2YS1LU21IMmdsYVJKVG9pdUY5MUVSbFRoNGxfTW5NbGFL?oc=5\" target=\"_blank\">Telenotícies - Montserrat és l'última etapa, abans d'arribar a Manresa, del Camí Ignasià</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">3Cat</font>\n(Published by 3Cat)\n(Feed publication date: 2025-01-11)",
+    "relevance": 9,
+    "notify": "quiet",
+    "publisher": "3Cat",
+    "publisher_url": "https://www.3cat.cat",
+    "is_new": true
+  },
+  {
+    "id": "c2279f8972af5180",
+    "detected_at": "2026-12-01T15:36:43+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczlhZEZrN29YOUdPM2VDT29mb0hsWVlmT055TFd3WENRWmFfT1ZGeVFJRURBdVc4Q3pnUS1CTFhqUG5KUm5SVGFSS0lkZWxyWFRvY1Y4VnAtcWcyYnoxcjI2bFo0TmxhR1hGREVRSEp6NUE1TkxOSndCM19lNExXc3RodFV1bFNmME5KUnVzeWZqYjVHekNGTl81b9IBoAFBVV95cUxPOVVkUTdNN2RWMDVvMUh1TnpIdHBMQzFPNGV0dXBfdjV4T2Rvc2NYcGxZZnR1dmpfUUR0bGtZMDhrMGJPWVdkd2VTdXRhem40Nnh5Z0V5eGlzcEpURnZ3aVhpNnA0Z2dqM3YtRDBqZWRSUnNobFExZjVYUF94LUxwVjRnR0lxWmhBOEprMC1JYW9UX3hNN0puZmJLLVQxaDZI?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Old Regió7 item: Manresa opens stairway Creu del Tort–Font de Fans path (May 2025)",
+    "summary_en": "Regió7 reported that Manresa would inaugurate on Tuesday a stairway between the Creu del Tort and the Font de Fans path. The feed dates it 2025-05-28, so this is a stale resurfacing; any route effect near the Manresa arrival would already be in place.",
+    "source_text": "Manresa inaugura dimarts l'escala entre la Creu del Tort i el camí de la Font de Fans - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPczlhZEZrN29YOUdPM2VDT29mb0hsWVlmT055TFd3WENRWmFfT1ZGeVFJRURBdVc4Q3pnUS1CTFhqUG5KUm5SVGFSS0lkZWxyWFRvY1Y4VnAtcWcyYnoxcjI2bFo0TmxhR1hGREVRSEp6NUE1TkxOSndCM19lNExXc3RodFV1bFNmME5KUnVzeWZqYjVHekNGTl81b9IBoAFBVV95cUxPOVVkUTdNN2RWMDVvMUh1TnpIdHBMQzFPNGV0dXBfdjV4T2Rvc2NYcGxZZnR1dmpfUUR0bGtZMDhrMGJPWVdkd2VTdXRhem40Nnh5Z0V5eGlzcEpURnZ3aVhpNnA0Z2dqM3YtRDBqZWRSUnNobFExZjVYUF94LUxwVjRnR0lxWmhBOEprMC1JYW9UX3hNN0puZmJLLVQxaDZI?oc=5\" target=\"_blank\">Manresa inaugura dimarts l'escala entre la Creu del Tort i el camí de la Font de Fans</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2025-05-28)",
+    "relevance": 11,
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
