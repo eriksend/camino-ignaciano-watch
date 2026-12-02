@@ -125,7 +125,7 @@ notification fields are in the table above.
 You can run the mechanical parts locally without the routine:
 
 ```
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 python scripts/fetch_sources.py     # writes state/new_items.json
 python scripts/fetch_fires.py       # writes state/fire_items.json (FWI + FIRMS)
 python scripts/fetch_alfa.py        # writes state/alfa_items.json (Pla ALFA)
@@ -142,9 +142,9 @@ purely local run will fetch and report but won't fill in summaries.
 
 ## Tests
 
-`tests/` holds ~95 pytest cases over the pure logic — date gating, the change-memory state
+`tests/` holds ~130 pytest cases over the pure logic — date gating, the change-memory state
 machine, the GeoTIFF parser, the geofence, the report's badges and the health classifier.
-Install with `pip install -r requirements-dev.txt` and run `python -m pytest -q`.
+Install with `python -m pip install -r requirements-dev.txt` and run `python -m pytest -q`.
 
 **These are a development tool, not a safety net for the daily run.** Nothing schedules them,
 and by design they never touch the network — which means they cannot catch this project's

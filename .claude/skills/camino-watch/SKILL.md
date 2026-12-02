@@ -21,12 +21,17 @@ source was unreachable it simply won't appear in the input; skip it silently.
 
 1. **Install + fetch.** Run:
    ```
-   pip install -r requirements.txt
+   python -m pip install -r requirements.txt
    python scripts/preflight.py        # STOP if this exits non-zero
    python scripts/fetch_sources.py
    python scripts/fetch_fires.py
    python scripts/fetch_alfa.py
    ```
+   Always install with **`python -m pip`**, never bare `pip`: the cloud image's `pip` has
+   belonged to a different Python than `python` (3.13 vs 3.11, Dec 2026), which installs the
+   dependencies where the scripts can't see them. `-m pip` always targets the interpreter
+   that runs the scripts.
+
    **`preflight.py` is a gate, not a formality.** It is offline and takes a second. If it
    exits non-zero, **stop and report the failures** — do not continue, do not "work around"
    it, do not commit. A broken config would otherwise let the run finish and produce nothing,

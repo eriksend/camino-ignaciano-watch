@@ -69,6 +69,13 @@ def check_imports() -> dict:
                  "fetch_fires", "fetch_alfa", "build_report"):
         try:
             mods[name] = importlib.import_module(name)
+        except ModuleNotFoundError as exc:
+            # A missing third-party package almost always means the deps were installed
+            # for a different interpreter (Dec 2026: the cloud image's bare `pip` was 3.13
+            # while `python` was 3.11). Say so, so the failure explains itself.
+            ver = sys.version.split()[0]
+            fail(f"scripts/{name}.py does not import: {exc} — this is Python {ver}; "
+                 f"install deps for it with: {sys.executable} -m pip install -r requirements.txt")
         except Exception as exc:
             fail(f"scripts/{name}.py does not import: {type(exc).__name__}: {exc}")
     return mods
