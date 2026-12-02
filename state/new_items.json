@@ -1,19 +1,17 @@
 [
   {
-    "source_name": "Google News — \"Camí Ignasià\" (CA)",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHd6X3drUXAyUEFhLVg5ZjVNejViWS1qaGxOVE5CWHh4bUVIaVRqdXo0U0dQb2xaZF9lczVFNDIwaHlYYS1TV1VycVp4SXhWc3RsaWdoeF92YWRXRDZqcUVlMUI0ZGJQZG8ySGc3ZkVnTHY2YS1LU21IMmdsYVJKVG9pdUY5MUVSbFRoNGxfTW5NbGFL?oc=5",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
     "region": "catalonia",
-    "tier": "social",
-    "lang": "ca",
-    "weight": 0.9,
+    "tier": "guide",
+    "lang": "es",
+    "weight": 1.4,
     "notify": "quiet",
-    "publisher": "3Cat",
-    "publisher_url": "https://www.3cat.cat",
-    "text": "Telenotícies - Montserrat és l'última etapa, abans d'arribar a Manresa, del Camí Ignasià - 3Cat\n<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHd6X3drUXAyUEFhLVg5ZjVNejViWS1qaGxOVE5CWHh4bUVIaVRqdXo0U0dQb2xaZF9lczVFNDIwaHlYYS1TV1VycVp4SXhWc3RsaWdoeF92YWRXRDZqcUVlMUI0ZGJQZG8ySGc3ZkVnTHY2YS1LU21IMmdsYVJKVG9pdUY5MUVSbFRoNGxfTW5NbGFL?oc=5\" target=\"_blank\">Telenotícies - Montserrat és l'última etapa, abans d'arribar a Manresa, del Camí Ignasià</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">3Cat</font>\n(Published by 3Cat)\n(Feed publication date: 2025-01-11)"
+    "text": "A partir de mañana, por prevención al aumentar los casos de gripe aviar en países como Francia o Portugal. Las ubicadas en zonas de especial riesgo y vigilancia"
   },
   {
     "source_name": "Google News — \"Camí Ignasià\" (CA)",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczlhZEZrN29YOUdPM2VDT29mb0hsWVlmT055TFd3WENRWmFfT1ZGeVFJRURBdVc4Q3pnUS1CTFhqUG5KUm5SVGFSS0lkZWxyWFRvY1Y4VnAtcWcyYnoxcjI2bFo0TmxhR1hGREVRSEp6NUE1TkxOSndCM19lNExXc3RodFV1bFNmME5KUnVzeWZqYjVHekNGTl81b9IBoAFBVV95cUxPOVVkUTdNN2RWMDVvMUh1TnpIdHBMQzFPNGV0dXBfdjV4T2Rvc2NYcGxZZnR1dmpfUUR0bGtZMDhrMGJPWVdkd2VTdXRhem40Nnh5Z0V5eGlzcEpURnZ3aVhpNnA0Z2dqM3YtRDBqZWRSUnNobFExZjVYUF94LUxwVjRnR0lxWmhBOEprMC1JYW9UX3hNN0puZmJLLVQxaDZI?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFE0amY0Xy1EMUVvb0ZMTlF4SGFSSV8xeTFJZ244cDlQajVqdE41YkdVNW5nOWFtTHh6S0VUSF90eHF1R2gtdkdqamk3OHhCZnI2MXRlOWRyYnhkb2R5T0F6RlVyMWx1MjhmcnlORXhmNmg3d0xSNzh5eVMybEdJN3p4V2pqVmpOVlNlSnIzXzdrSzROWktjV0Z4OXHSAaIBQVVfeXFMUFlzQ0FMZUlrTDV2NGJMcHZDdkZZY3gwUG5VTFNjY3hFVFItb0luX0ZDcTJHMkkzYXJIZnp4QklURVQ5eGVaTEdabnlvWUlDRjRFanJZTmo2YkxfYWhVVE9wWTVXNmlpRXU0WUFoUDZOQ0s1OW1NUFFlYVBRczdKOWhYU1Bkc3Y1MnZWa0Nyb25taERENE11azYwMTQ5blRWUU93?oc=5",
     "region": "catalonia",
     "tier": "social",
     "lang": "ca",
@@ -21,6 +19,30 @@
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
-    "text": "Manresa inaugura dimarts l'escala entre la Creu del Tort i el camí de la Font de Fans - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPczlhZEZrN29YOUdPM2VDT29mb0hsWVlmT055TFd3WENRWmFfT1ZGeVFJRURBdVc4Q3pnUS1CTFhqUG5KUm5SVGFSS0lkZWxyWFRvY1Y4VnAtcWcyYnoxcjI2bFo0TmxhR1hGREVRSEp6NUE1TkxOSndCM19lNExXc3RodFV1bFNmME5KUnVzeWZqYjVHekNGTl81b9IBoAFBVV95cUxPOVVkUTdNN2RWMDVvMUh1TnpIdHBMQzFPNGV0dXBfdjV4T2Rvc2NYcGxZZnR1dmpfUUR0bGtZMDhrMGJPWVdkd2VTdXRhem40Nnh5Z0V5eGlzcEpURnZ3aVhpNnA0Z2dqM3YtRDBqZWRSUnNobFExZjVYUF94LUxwVjRnR0lxWmhBOEprMC1JYW9UX3hNN0puZmJLLVQxaDZI?oc=5\" target=\"_blank\">Manresa inaugura dimarts l'escala entre la Creu del Tort i el camí de la Font de Fans</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2025-05-28)"
+    "text": "Les Jornades Gastronòmiques del Camí Ignasià tindran Lleida de convidada - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFE0amY0Xy1EMUVvb0ZMTlF4SGFSSV8xeTFJZ244cDlQajVqdE41YkdVNW5nOWFtTHh6S0VUSF90eHF1R2gtdkdqamk3OHhCZnI2MXRlOWRyYnhkb2R5T0F6RlVyMWx1MjhmcnlORXhmNmg3d0xSNzh5eVMybEdJN3p4V2pqVmpOVlNlSnIzXzdrSzROWktjV0Z4OXHSAaIBQVVfeXFMUFlzQ0FMZUlrTDV2NGJMcHZDdkZZY3gwUG5VTFNjY3hFVFItb0luX0ZDcTJHMkkzYXJIZnp4QklURVQ5eGVaTEdabnlvWUlDRjRFanJZTmo2YkxfYWhVVE9wWTVXNmlpRXU0WUFoUDZOQ0s1OW1NUFFlYVBRczdKOWhYU1Bkc3Y1MnZWa0Nyb25taERENE11azYwMTQ5blRWUU93?oc=5\" target=\"_blank\">Les Jornades Gastronòmiques del Camí Ignasià tindran Lleida de convidada</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2024-02-27)"
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkVwd1EzdGlJQkw3Tmw3NXRWN19WQThYdGRJTnhGYXRQZUFqY1BDZXBrY2tVdjd1NGk4X2taNmF4RS04TzNNRGI5cFg0R0ZMX1BTR0JjUjlLemxXUVFtSzByUE9rb2NQUTZ1aWx4cktuamhBNThRdllrcG94Y05tNGNRTnNpZVNLdUlBR0FCcTQ5ZFcxc2F4Y0YyR3hTTTl30gGmAUFVX3lxTE5HUGtFeW5pM1ZhUmRsRW5QbjM4LXJMSzNzbVc5MFkzaHk1bkhGZHhZYS1KUWF2cV8wX28tbzVDS0FQeVBUNWk5TmhqWW1QZy15SjRmclp2VGgxZ3h6eGxneldFQVktUGNrVlczNUNhd0c2T2tCOTl2V0JteG1tTkN4TmRwb1RxSjA3X0tMY1FYOXRQRXRnQzZwSlZrX3RUenFVYjhwa1E?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "text": "Descobrir Manresa i els racons del cor de Catalunya - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkVwd1EzdGlJQkw3Tmw3NXRWN19WQThYdGRJTnhGYXRQZUFqY1BDZXBrY2tVdjd1NGk4X2taNmF4RS04TzNNRGI5cFg0R0ZMX1BTR0JjUjlLemxXUVFtSzByUE9rb2NQUTZ1aWx4cktuamhBNThRdllrcG94Y05tNGNRTnNpZVNLdUlBR0FCcTQ5ZFcxc2F4Y0YyR3hTTTl30gGmAUFVX3lxTE5HUGtFeW5pM1ZhUmRsRW5QbjM4LXJMSzNzbVc5MFkzaHk1bkhGZHhZYS1KUWF2cV8wX28tbzVDS0FQeVBUNWk5TmhqWW1QZy15SjRmclp2VGgxZ3h6eGxneldFQVktUGNrVlczNUNhd0c2T2tCOTl2V0JteG1tTkN4TmRwb1RxSjA3X0tMY1FYOXRQRXRnQzZwSlZrX3RUenFVYjhwa1E?oc=5\" target=\"_blank\">Descobrir Manresa i els racons del cor de Catalunya</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2019-04-08)"
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93TEtoWEkxTUlHRm9aMVJvM1M5bjI1LXhnVHJkLVloVGdpSDNTS2J6Z2dYT2tZM2FMZ3pVcWY0eExZVjNpdTh3UlBJeEJENHlQY0szWThmZ19zZjFwN2xoOGRfYnNJZDJvVGdRbnJyVWtTWGxTbmxsMXRrRmVpdw?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "Catalunya Religió",
+    "publisher_url": "https://www.catalunyareligio.cat",
+    "text": "8 camins espirituals per fer aquest estiu (I) - Catalunya Religió\n<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE93TEtoWEkxTUlHRm9aMVJvM1M5bjI1LXhnVHJkLVloVGdpSDNTS2J6Z2dYT2tZM2FMZ3pVcWY0eExZVjNpdTh3UlBJeEJENHlQY0szWThmZ19zZjFwN2xoOGRfYnNJZDJvVGdRbnJyVWtTWGxTbmxsMXRrRmVpdw?oc=5\" target=\"_blank\">8 camins espirituals per fer aquest estiu (I)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Religió</font>\n(Published by Catalunya Religió)\n(Feed publication date: 2024-07-30)"
   }
 ]
