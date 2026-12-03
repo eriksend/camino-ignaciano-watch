@@ -1,48 +1,26 @@
 [
   {
-    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
-    "url": "https://www.segre.com/es/agricultura-ganaderia/",
-    "region": "catalonia",
-    "tier": "guide",
-    "lang": "es",
-    "weight": 1.4,
+    "source_name": "Google News — \"Ignatian Camino\" (EN)",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pGQlpJWk9XTFNZbmVFN0E1ampUMkpsa2J1MjNYTUYxZC1GWmxVbXM1d2FpaHNvOU1uUWdnSi1rN2tEb2l4Tk9QaTlDZXZPVEI1Y1BVR3plYlZMdllmUzBfdkoxUjFvSGxFcm9mNjVqSWFncnVaRlIzTnhaT3BfeXlLU2hheU4xY2k3OVM3NVRsd1Foa3ZZQkFKNTFXMVlaTG81RzRnWFVXamcta2FvQWxzbmFTUlZtYVltZTU0dnpMMFZaRFlELXRMWG12X01RN1R2Y0wzb9IB3AFBVV95cUxOZGMxblowcmotQ3JqcU5ucHZwbmpVU25EN3NUSUdNb1FuVEoySmkzLUJWZnRFaW9tTmZlMXA5c200Z25RZnJlYUUxN01tT1ZSdGNQVkZYdzRFQm82c3ZPTGl0Ul84NDQwT002VTNUMWMtQVBLZlZEbXdDelQ0emxQdFl1RnBVQzhqT1lqeFh3eGgyNU4zN0dhbmp6dzF5cGViTG1hd2lPRlVUdm1TTVl0T0pNYk04d3hYTmg5bU5qTm0ta2h2azcyTFV5UUpKSDBOeUF4bWtEUzNBd3Fn?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "en",
+    "weight": 0.9,
     "notify": "quiet",
-    "text": "A partir de mañana, por prevención al aumentar los casos de gripe aviar en países como Francia o Portugal. Las ubicadas en zonas de especial riesgo y vigilancia"
+    "publisher": "WETM",
+    "publisher_url": "https://www.mytwintiers.com",
+    "text": "One tireless Jesuit keeps alive a pilgrim path for St. Ignatius in Spain - WETM\n<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pGQlpJWk9XTFNZbmVFN0E1ampUMkpsa2J1MjNYTUYxZC1GWmxVbXM1d2FpaHNvOU1uUWdnSi1rN2tEb2l4Tk9QaTlDZXZPVEI1Y1BVR3plYlZMdllmUzBfdkoxUjFvSGxFcm9mNjVqSWFncnVaRlIzTnhaT3BfeXlLU2hheU4xY2k3OVM3NVRsd1Foa3ZZQkFKNTFXMVlaTG81RzRnWFVXamcta2FvQWxzbmFTUlZtYVltZTU0dnpMMFZaRFlELXRMWG12X01RN1R2Y0wzb9IB3AFBVV95cUxOZGMxblowcmotQ3JqcU5ucHZwbmpVU25EN3NUSUdNb1FuVEoySmkzLUJWZnRFaW9tTmZlMXA5c200Z25RZnJlYUUxN01tT1ZSdGNQVkZYdzRFQm82c3ZPTGl0Ul84NDQwT002VTNUMWMtQVBLZlZEbXdDelQ0emxQdFl1RnBVQzhqT1lqeFh3eGgyNU4zN0dhbmp6dzF5cGViTG1hd2lPRlVUdm1TTVl0T0pNYk04d3hYTmg5bU5qTm0ta2h2azcyTFV5UUpKSDBOeUF4bWtEUzNBd3Fn?oc=5\" target=\"_blank\">One tireless Jesuit keeps alive a pilgrim path for St. Ignatius in Spain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WETM</font>\n(Published by WETM)\n(Feed publication date: 2025-07-15)"
   },
   {
     "source_name": "Google News — \"Camí Ignasià\" (CA)",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFE0amY0Xy1EMUVvb0ZMTlF4SGFSSV8xeTFJZ244cDlQajVqdE41YkdVNW5nOWFtTHh6S0VUSF90eHF1R2gtdkdqamk3OHhCZnI2MXRlOWRyYnhkb2R5T0F6RlVyMWx1MjhmcnlORXhmNmg3d0xSNzh5eVMybEdJN3p4V2pqVmpOVlNlSnIzXzdrSzROWktjV0Z4OXHSAaIBQVVfeXFMUFlzQ0FMZUlrTDV2NGJMcHZDdkZZY3gwUG5VTFNjY3hFVFItb0luX0ZDcTJHMkkzYXJIZnp4QklURVQ5eGVaTEdabnlvWUlDRjRFanJZTmo2YkxfYWhVVE9wWTVXNmlpRXU0WUFoUDZOQ0s1OW1NUFFlYVBRczdKOWhYU1Bkc3Y1MnZWa0Nyb25taERENE11azYwMTQ5blRWUU93?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeEo1QllIRWdsYXRHb0VVSDE4UVdnRXdoRnhDVXA0OV9rdnF6TEU0MUVwSnpZRDlhYXNtQkNqSEhlZk9vVkNpMk0yRERCMkZpbFlCWndkdHhIanpOc2p3azVGU3VlU3R4ZE84Mkw3OWlGd09fUmZBTXJxcGtsYUstSFd2UXhJT3dnZW1tN0FQeHlJb2VnYUM3ek9UaFFXNmRqaE9SSkJnM2doS1RObWwwZg?oc=5",
     "region": "catalonia",
     "tier": "social",
     "lang": "ca",
     "weight": 0.9,
     "notify": "quiet",
-    "publisher": "Regió7",
-    "publisher_url": "https://www.regio7.cat",
-    "text": "Les Jornades Gastronòmiques del Camí Ignasià tindran Lleida de convidada - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFE0amY0Xy1EMUVvb0ZMTlF4SGFSSV8xeTFJZ244cDlQajVqdE41YkdVNW5nOWFtTHh6S0VUSF90eHF1R2gtdkdqamk3OHhCZnI2MXRlOWRyYnhkb2R5T0F6RlVyMWx1MjhmcnlORXhmNmg3d0xSNzh5eVMybEdJN3p4V2pqVmpOVlNlSnIzXzdrSzROWktjV0Z4OXHSAaIBQVVfeXFMUFlzQ0FMZUlrTDV2NGJMcHZDdkZZY3gwUG5VTFNjY3hFVFItb0luX0ZDcTJHMkkzYXJIZnp4QklURVQ5eGVaTEdabnlvWUlDRjRFanJZTmo2YkxfYWhVVE9wWTVXNmlpRXU0WUFoUDZOQ0s1OW1NUFFlYVBRczdKOWhYU1Bkc3Y1MnZWa0Nyb25taERENE11azYwMTQ5blRWUU93?oc=5\" target=\"_blank\">Les Jornades Gastronòmiques del Camí Ignasià tindran Lleida de convidada</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2024-02-27)"
-  },
-  {
-    "source_name": "Google News — \"Camí Ignasià\" (CA)",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkVwd1EzdGlJQkw3Tmw3NXRWN19WQThYdGRJTnhGYXRQZUFqY1BDZXBrY2tVdjd1NGk4X2taNmF4RS04TzNNRGI5cFg0R0ZMX1BTR0JjUjlLemxXUVFtSzByUE9rb2NQUTZ1aWx4cktuamhBNThRdllrcG94Y05tNGNRTnNpZVNLdUlBR0FCcTQ5ZFcxc2F4Y0YyR3hTTTl30gGmAUFVX3lxTE5HUGtFeW5pM1ZhUmRsRW5QbjM4LXJMSzNzbVc5MFkzaHk1bkhGZHhZYS1KUWF2cV8wX28tbzVDS0FQeVBUNWk5TmhqWW1QZy15SjRmclp2VGgxZ3h6eGxneldFQVktUGNrVlczNUNhd0c2T2tCOTl2V0JteG1tTkN4TmRwb1RxSjA3X0tMY1FYOXRQRXRnQzZwSlZrX3RUenFVYjhwa1E?oc=5",
-    "region": "catalonia",
-    "tier": "social",
-    "lang": "ca",
-    "weight": 0.9,
-    "notify": "quiet",
-    "publisher": "Regió7",
-    "publisher_url": "https://www.regio7.cat",
-    "text": "Descobrir Manresa i els racons del cor de Catalunya - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkVwd1EzdGlJQkw3Tmw3NXRWN19WQThYdGRJTnhGYXRQZUFqY1BDZXBrY2tVdjd1NGk4X2taNmF4RS04TzNNRGI5cFg0R0ZMX1BTR0JjUjlLemxXUVFtSzByUE9rb2NQUTZ1aWx4cktuamhBNThRdllrcG94Y05tNGNRTnNpZVNLdUlBR0FCcTQ5ZFcxc2F4Y0YyR3hTTTl30gGmAUFVX3lxTE5HUGtFeW5pM1ZhUmRsRW5QbjM4LXJMSzNzbVc5MFkzaHk1bkhGZHhZYS1KUWF2cV8wX28tbzVDS0FQeVBUNWk5TmhqWW1QZy15SjRmclp2VGgxZ3h6eGxneldFQVktUGNrVlczNUNhd0c2T2tCOTl2V0JteG1tTkN4TmRwb1RxSjA3X0tMY1FYOXRQRXRnQzZwSlZrX3RUenFVYjhwa1E?oc=5\" target=\"_blank\">Descobrir Manresa i els racons del cor de Catalunya</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2019-04-08)"
-  },
-  {
-    "source_name": "Google News — \"Camí Ignasià\" (CA)",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93TEtoWEkxTUlHRm9aMVJvM1M5bjI1LXhnVHJkLVloVGdpSDNTS2J6Z2dYT2tZM2FMZ3pVcWY0eExZVjNpdTh3UlBJeEJENHlQY0szWThmZ19zZjFwN2xoOGRfYnNJZDJvVGdRbnJyVWtTWGxTbmxsMXRrRmVpdw?oc=5",
-    "region": "catalonia",
-    "tier": "social",
-    "lang": "ca",
-    "weight": 0.9,
-    "notify": "quiet",
-    "publisher": "Catalunya Religió",
-    "publisher_url": "https://www.catalunyareligio.cat",
-    "text": "8 camins espirituals per fer aquest estiu (I) - Catalunya Religió\n<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE93TEtoWEkxTUlHRm9aMVJvM1M5bjI1LXhnVHJkLVloVGdpSDNTS2J6Z2dYT2tZM2FMZ3pVcWY0eExZVjNpdTh3UlBJeEJENHlQY0szWThmZ19zZjFwN2xoOGRfYnNJZDJvVGdRbnJyVWtTWGxTbmxsMXRrRmVpdw?oc=5\" target=\"_blank\">8 camins espirituals per fer aquest estiu (I)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Religió</font>\n(Published by Catalunya Religió)\n(Feed publication date: 2024-07-30)"
+    "publisher": "El Punt Avui",
+    "publisher_url": "https://www.elpuntavui.cat",
+    "text": "Constituïda l’Associació de Municipis del Camí Ignasià | M.R | Montserrat | Societat - El Punt Avui\n<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOeEo1QllIRWdsYXRHb0VVSDE4UVdnRXdoRnhDVXA0OV9rdnF6TEU0MUVwSnpZRDlhYXNtQkNqSEhlZk9vVkNpMk0yRERCMkZpbFlCWndkdHhIanpOc2p3azVGU3VlU3R4ZE84Mkw3OWlGd09fUmZBTXJxcGtsYUstSFd2UXhJT3dnZW1tN0FQeHlJb2VnYUM3ek9UaFFXNmRqaE9SSkJnM2doS1RObWwwZg?oc=5\" target=\"_blank\">Constituïda l’Associació de Municipis del Camí Ignasià | M.R | Montserrat | Societat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Punt Avui</font>\n(Published by El Punt Avui)\n(Feed publication date: 2025-01-11)"
   }
 ]

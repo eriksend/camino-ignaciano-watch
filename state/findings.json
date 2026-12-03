@@ -1,31 +1,5 @@
 [
   {
-    "id": "cfabb837b554ac08",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Gronze — Camino Ignaciano (General)",
-    "url": "https://www.gronze.com/foros/general/camino-ignaciano-2",
-    "region": "whole",
-    "tier": "forum",
-    "lang": "es",
-    "title": "Gronze Forum — Firsthand Camino Ignaciano Stage Tips and Pilgrim Experiences",
-    "summary_en": "Gronze forum contributors share accounts of the Camino Ignaciano (27 stages, 651 km from Loiola/Azpeitia to Montserrat/Manresa). Stage 2, from Zumárraga or Legazpi to Arántzazu (15–19 km), is described as the hardest and requires extra water and food. The route is uncrowded; one group completed it over four years, one week per year. Municipal involvement in pilgrim accommodation is growing.",
-    "relevance": 50,
-    "is_new": false
-  },
-  {
-    "id": "052314822f7e9c15",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Gronze — Información Camino Ignaciano (Otros Caminos)",
-    "url": "https://www.gronze.com/foros/otros-caminos/informacion-sobre-camino-ignaciano",
-    "region": "whole",
-    "tier": "forum",
-    "lang": "es",
-    "title": "Gronze Forum — 2019 Camino Ignaciano Information Request Thread",
-    "summary_en": "A 2019 Gronze forum thread where an Italian pilgrim asks for information about the Camino Ignaciano route and services before an August walk. The thread is a general inquiry with limited practical detail.",
-    "relevance": 15,
-    "is_new": false
-  },
-  {
     "id": "8e825e4a62e8e8ae",
     "detected_at": "2026-06-17T14:44:35+00:00",
     "source_name": "Nos vamos de ruta — Camino Ignaciano",
@@ -7487,7 +7461,7 @@
     "source_text": "A partir de mañana, por prevención al aumentar los casos de gripe aviar en países como Francia o Portugal. Las ubicadas en zonas de especial riesgo y vigilancia",
     "relevance": 4,
     "notify": "quiet",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "c73be8aa6f6b9788",
@@ -7504,7 +7478,7 @@
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "d2cf1871542db5f7",
@@ -7521,7 +7495,7 @@
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ba2e14026f2cbdbe",
@@ -7538,6 +7512,40 @@
     "notify": "quiet",
     "publisher": "Catalunya Religió",
     "publisher_url": "https://www.catalunyareligio.cat",
+    "is_new": false
+  },
+  {
+    "id": "50a197aacbc3e4c2",
+    "detected_at": "2026-12-03T15:35:37+00:00",
+    "source_name": "Google News — \"Ignatian Camino\" (EN)",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pGQlpJWk9XTFNZbmVFN0E1ampUMkpsa2J1MjNYTUYxZC1GWmxVbXM1d2FpaHNvOU1uUWdnSi1rN2tEb2l4Tk9QaTlDZXZPVEI1Y1BVR3plYlZMdllmUzBfdkoxUjFvSGxFcm9mNjVqSWFncnVaRlIzTnhaT3BfeXlLU2hheU4xY2k3OVM3NVRsd1Foa3ZZQkFKNTFXMVlaTG81RzRnWFVXamcta2FvQWxzbmFTUlZtYVltZTU0dnpMMFZaRFlELXRMWG12X01RN1R2Y0wzb9IB3AFBVV95cUxOZGMxblowcmotQ3JqcU5ucHZwbmpVU25EN3NUSUdNb1FuVEoySmkzLUJWZnRFaW9tTmZlMXA5c200Z25RZnJlYUUxN01tT1ZSdGNQVkZYdzRFQm82c3ZPTGl0Ul84NDQwT002VTNUMWMtQVBLZlZEbXdDelQ0emxQdFl1RnBVQzhqT1lqeFh3eGgyNU4zN0dhbmp6dzF5cGViTG1hd2lPRlVUdm1TTVl0T0pNYk04d3hYTmg5bU5qTm0ta2h2azcyTFV5UUpKSDBOeUF4bWtEUzNBd3Fn?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "en",
+    "title": "WETM: Jesuit keeps the St. Ignatius pilgrim path alive (old July 2025 feature)",
+    "summary_en": "WETM carries the wire feature about a Jesuit who maintains the Ignatian pilgrim path in Spain. The feed dates it 2025-07-15, so this is an old piece resurfaced by Google News, not new route information; the same story has been logged several times before.",
+    "source_text": "One tireless Jesuit keeps alive a pilgrim path for St. Ignatius in Spain - WETM\n<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0pGQlpJWk9XTFNZbmVFN0E1ampUMkpsa2J1MjNYTUYxZC1GWmxVbXM1d2FpaHNvOU1uUWdnSi1rN2tEb2l4Tk9QaTlDZXZPVEI1Y1BVR3plYlZMdllmUzBfdkoxUjFvSGxFcm9mNjVqSWFncnVaRlIzTnhaT3BfeXlLU2hheU4xY2k3OVM3NVRsd1Foa3ZZQkFKNTFXMVlaTG81RzRnWFVXamcta2FvQWxzbmFTUlZtYVltZTU0dnpMMFZaRFlELXRMWG12X01RN1R2Y0wzb9IB3AFBVV95cUxOZGMxblowcmotQ3JqcU5ucHZwbmpVU25EN3NUSUdNb1FuVEoySmkzLUJWZnRFaW9tTmZlMXA5c200Z25RZnJlYUUxN01tT1ZSdGNQVkZYdzRFQm82c3ZPTGl0Ul84NDQwT002VTNUMWMtQVBLZlZEbXdDelQ0emxQdFl1RnBVQzhqT1lqeFh3eGgyNU4zN0dhbmp6dzF5cGViTG1hd2lPRlVUdm1TTVl0T0pNYk04d3hYTmg5bU5qTm0ta2h2azcyTFV5UUpKSDBOeUF4bWtEUzNBd3Fn?oc=5\" target=\"_blank\">One tireless Jesuit keeps alive a pilgrim path for St. Ignatius in Spain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WETM</font>\n(Published by WETM)\n(Feed publication date: 2025-07-15)",
+    "relevance": 8,
+    "notify": "quiet",
+    "publisher": "WETM",
+    "publisher_url": "https://www.mytwintiers.com",
+    "is_new": true
+  },
+  {
+    "id": "1dafca72cc92a91a",
+    "detected_at": "2026-12-03T15:35:37+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeEo1QllIRWdsYXRHb0VVSDE4UVdnRXdoRnhDVXA0OV9rdnF6TEU0MUVwSnpZRDlhYXNtQkNqSEhlZk9vVkNpMk0yRERCMkZpbFlCWndkdHhIanpOc2p3azVGU3VlU3R4ZE84Mkw3OWlGd09fUmZBTXJxcGtsYUstSFd2UXhJT3dnZW1tN0FQeHlJb2VnYUM3ek9UaFFXNmRqaE9SSkJnM2doS1RObWwwZg?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "El Punt Avui: Camí Ignasià municipalities' association formed (old Jan 2025 item)",
+    "summary_en": "El Punt Avui reports the constitution of the Associació de Municipis del Camí Ignasià (Montserrat). The feed dates it 2025-01-11, so this is a stale resurfacing of old news with no new practical detail for the walk.",
+    "source_text": "Constituïda l’Associació de Municipis del Camí Ignasià | M.R | Montserrat | Societat - El Punt Avui\n<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOeEo1QllIRWdsYXRHb0VVSDE4UVdnRXdoRnhDVXA0OV9rdnF6TEU0MUVwSnpZRDlhYXNtQkNqSEhlZk9vVkNpMk0yRERCMkZpbFlCWndkdHhIanpOc2p3azVGU3VlU3R4ZE84Mkw3OWlGd09fUmZBTXJxcGtsYUstSFd2UXhJT3dnZW1tN0FQeHlJb2VnYUM3ek9UaFFXNmRqaE9SSkJnM2doS1RObWwwZg?oc=5\" target=\"_blank\">Constituïda l’Associació de Municipis del Camí Ignasià | M.R | Montserrat | Societat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Punt Avui</font>\n(Published by El Punt Avui)\n(Feed publication date: 2025-01-11)",
+    "relevance": 6,
+    "notify": "quiet",
+    "publisher": "El Punt Avui",
+    "publisher_url": "https://www.elpuntavui.cat",
     "is_new": true
   }
 ]
