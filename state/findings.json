@@ -1,44 +1,5 @@
 [
   {
-    "id": "8e825e4a62e8e8ae",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Nos vamos de ruta — Camino Ignaciano",
-    "url": "https://nosvamosderuta.es/camino-ignaciano/",
-    "region": "whole",
-    "tier": "blog",
-    "lang": "es",
-    "title": "Nos Vamos de Ruta — General Camino Ignaciano Route Overview",
-    "summary_en": "A Spanish travel blog provides a general introduction to the Camino Ignaciano, tracing St. Ignatius of Loyola's 1522 path from Azpeitia (Basque Country) to Manresa (Catalonia). The post covers spiritual significance without specific practical planning detail.",
-    "relevance": 16,
-    "is_new": false
-  },
-  {
-    "id": "8365decbe2cfe397",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Fermín Lopetegui — Guía (blog)",
-    "url": "http://ferminlopetegui.blogspot.com/",
-    "region": "basque",
-    "tier": "blog",
-    "lang": "es",
-    "title": "Fermín Lopetegui Guide — Jubilee Year Context and Catalonia Stage Breakdown",
-    "summary_en": "An article in the Bulletin of the Association of Friends of the Camino de Santiago de Gipuzkoa describes the 2022 Camino Ignaciano Jubilee Year (plenary indulgence granted by Pope Francis, concluded July 31, 2022). The author proposes modified stage distances for the Catalonia section: Stage 21 Fraga–Lleida (33 km, mostly flat asphalt), then Lleida–Castellnou de Seana and onward, redistributed into segments of 20–33 km.",
-    "relevance": 34,
-    "is_new": false
-  },
-  {
-    "id": "44a9ae3d1d0030d8",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Marly Camino — Ignatian Camino",
-    "url": "https://marlycamino.com/camino/ignatian-camino/",
-    "region": "whole",
-    "tier": "tour",
-    "lang": "en",
-    "title": "Marly Camino — Ignatian Camino Tour Overview",
-    "summary_en": "Marly Camino's tour page describes the Ignatian Camino route from Loyola through mountains, desert, and plains to Manresa. The page is general marketing content without specific departure dates or prices for walking pilgrims.",
-    "relevance": 12,
-    "is_new": false
-  },
-  {
     "id": "abca2afe7f25caa1",
     "detected_at": "2026-06-17T14:44:35+00:00",
     "source_name": "Camino Ignaciano MTB",
@@ -7529,7 +7490,7 @@
     "notify": "quiet",
     "publisher": "WETM",
     "publisher_url": "https://www.mytwintiers.com",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "1dafca72cc92a91a",
@@ -7546,6 +7507,57 @@
     "notify": "quiet",
     "publisher": "El Punt Avui",
     "publisher_url": "https://www.elpuntavui.cat",
+    "is_new": false
+  },
+  {
+    "id": "03a582fe4a7380ea",
+    "detected_at": "2026-12-04T15:35:48+00:00",
+    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNmtVaXhFdTFtVlp4d0ZZbWlhSGw2VVNDd2k2Uk1lMWc3bUtzRnVyZF9OMHlRMjU2dlNVOTd0ZnRJMmVjNTl1SktVZXR6ZzV4aVlDb00zS285SW12UXdlZm5KYk5vZlZYQkt1WFRzZEdGRG9aWUZEUXlSM1Y2Wms1TER4SGhRNzFUSC1scHFpeW9SMG1KLTBMZmczanFBMkQ4eU9rcE5CQk9JdDJLd1FrdF8zVkFrc0ZGS3cxbldzTjFhdw?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "es",
+    "title": "Alagón has gone a year without a tourist office (IU Aragón; old item, Jun 2026)",
+    "summary_en": "Izquierda Unida Aragón criticises the town of Alagón for having been without a tourist office for a year amid a boom in cultural tourism. Stale resurfacing: the feed publication date is 2026-06-12, and the piece is a political statement with no stated route, lodging or service change for the Camino.",
+    "source_text": "Un año sin oficina de turismo en Alagón: una oportunidad perdida en pleno auge del turismo cultural - Izquierda Unida Aragón\n<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNmtVaXhFdTFtVlp4d0ZZbWlhSGw2VVNDd2k2Uk1lMWc3bUtzRnVyZF9OMHlRMjU2dlNVOTd0ZnRJMmVjNTl1SktVZXR6ZzV4aVlDb00zS285SW12UXdlZm5KYk5vZlZYQkt1WFRzZEdGRG9aWUZEUXlSM1Y2Wms1TER4SGhRNzFUSC1scHFpeW9SMG1KLTBMZmczanFBMkQ4eU9rcE5CQk9JdDJLd1FrdF8zVkFrc0ZGS3cxbldzTjFhdw?oc=5\" target=\"_blank\">Un año sin oficina de turismo en Alagón: una oportunidad perdida en pleno auge del turismo cultural</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Izquierda Unida Aragón</font>\n(Published by Izquierda Unida Aragón)\n(Feed publication date: 2026-06-12)",
+    "relevance": 7,
+    "notify": "quiet",
+    "publisher": "Izquierda Unida Aragón",
+    "publisher_url": "https://www.iuaragon.com",
+    "is_new": true
+  },
+  {
+    "id": "3d65b748c7cc4298",
+    "detected_at": "2026-12-04T15:35:48+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPak91V2lIc3JDbldvZUk3bVRwZ0hfYk03TjJLYWpxS1phdDE5NmtjWGNmeFBicnYtUm8wc0pPUW5PNGpRMkFSOEFvNnZkeTJwcV9mV1N4ZzFUOWp2Sm5PT1Nud1VlTzVFMklORk8waWVlVnZXYjlOdjhRNVZTczJ1UUJPVWhfaC1DMl9UUEFWVlFDWVpZbDVXN1FpM1lXQktWYVJPS1l0Ymo?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "“Use of Catalan has also declined in the Church” (El Punt Avui; old item, 2022)",
+    "summary_en": "El Punt Avui interview piece about the decline of Catalan in the Church. Stale resurfacing from 2022-08-05 and off-topic for planning the walk.",
+    "source_text": "“L’ús del català també ha retrocedit a l’Església” | Mireia Rourera | Barcelona | Societat - El Punt Avui\n<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPak91V2lIc3JDbldvZUk3bVRwZ0hfYk03TjJLYWpxS1phdDE5NmtjWGNmeFBicnYtUm8wc0pPUW5PNGpRMkFSOEFvNnZkeTJwcV9mV1N4ZzFUOWp2Sm5PT1Nud1VlTzVFMklORk8waWVlVnZXYjlOdjhRNVZTczJ1UUJPVWhfaC1DMl9UUEFWVlFDWVpZbDVXN1FpM1lXQktWYVJPS1l0Ymo?oc=5\" target=\"_blank\">“L’ús del català també ha retrocedit a l’Església” | Mireia Rourera | Barcelona | Societat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Punt Avui</font>\n(Published by El Punt Avui)\n(Feed publication date: 2022-08-05)",
+    "relevance": 2,
+    "notify": "quiet",
+    "publisher": "El Punt Avui",
+    "publisher_url": "https://www.elpuntavui.cat",
+    "is_new": true
+  },
+  {
+    "id": "8ae48973569adef1",
+    "detected_at": "2026-12-04T15:35:48+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnVjUFVDLWJ1THdmWi1MREplR3ljUnBXMlRDMzdzcGg5T0ZWU2RXVThmQm9Xam12NDJlTURrRDByc0VkR01oRGNObTV4Sm1HVjYyR2tjNFRwenZCd2NkMWp2blFnY003TlBsUkZCVUpYVlYtZVQzM1FJM3F6RnNmZHNjWGw2OXFLdzI2RmkwdmpNdG9remlJcElKeHk0TkJFdkw4NDBpX0k2c0RlUm5z0gG0AUFVX3lxTE9oWWNyZ09vSXUzTkxIbW05WlpyVHdaY0FIbUxEZ1FlUVpTSFBPZnl4dDhmUGhVV05oT1lxYktMa0N4anpnMW9KNXJ1TlQ2bnFlTWFGSEdxSkRkRnZ6SjgwREtGVkE1NThSR2JhTjBvS2xLLXJ1VzZZMzFSd01pMGhmWTNFeGFNR3ZpaENteEhXS1VxRExQNTRCbVhZS0s1M2s4LWJDUTBWcDByQzVkc2xtVjhtaA?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "A privileged viewpoint over Manresa with history (Regió7; old item, Apr 2024)",
+    "summary_en": "Regió7 feature on a historic viewpoint in Manresa. Stale resurfacing (feed publication date 2024-04-19); general local-interest content with no practical change for pilgrims.",
+    "source_text": "Un mirador privilegiat de Manresa amb història - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnVjUFVDLWJ1THdmWi1MREplR3ljUnBXMlRDMzdzcGg5T0ZWU2RXVThmQm9Xam12NDJlTURrRDByc0VkR01oRGNObTV4Sm1HVjYyR2tjNFRwenZCd2NkMWp2blFnY003TlBsUkZCVUpYVlYtZVQzM1FJM3F6RnNmZHNjWGw2OXFLdzI2RmkwdmpNdG9remlJcElKeHk0TkJFdkw4NDBpX0k2c0RlUm5z0gG0AUFVX3lxTE9oWWNyZ09vSXUzTkxIbW05WlpyVHdaY0FIbUxEZ1FlUVpTSFBPZnl4dDhmUGhVV05oT1lxYktMa0N4anpnMW9KNXJ1TlQ2bnFlTWFGSEdxSkRkRnZ6SjgwREtGVkE1NThSR2JhTjBvS2xLLXJ1VzZZMzFSd01pMGhmWTNFeGFNR3ZpaENteEhXS1VxRExQNTRCbVhZS0s1M2s4LWJDUTBWcDByQzVkc2xtVjhtaA?oc=5\" target=\"_blank\">Un mirador privilegiat de Manresa amb història</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2024-04-19)",
+    "relevance": 4,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
     "is_new": true
   }
 ]
