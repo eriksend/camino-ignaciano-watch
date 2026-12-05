@@ -1,44 +1,5 @@
 [
   {
-    "id": "abca2afe7f25caa1",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Camino Ignaciano MTB",
-    "url": "https://www.caminoignacianomtb.com/",
-    "region": "whole",
-    "tier": "tour",
-    "lang": "es",
-    "title": "Camino Ignaciano MTB — Mountain Bike Tour with Luggage Transfer",
-    "summary_en": "The Camino Ignaciano MTB operator offers a mountain bike version of the route with luggage transfer included in all packages. Not directly relevant to walking pilgrims.",
-    "relevance": 2,
-    "is_new": false
-  },
-  {
-    "id": "ae56b6ba5829077b",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Cova de Sant Ignasi — Notícies (Manresa)",
-    "url": "https://www.covamanresa.cat/en/actualitat",
-    "region": "catalonia",
-    "tier": "official",
-    "lang": "en",
-    "title": "Cova de Sant Ignasi — Symposium June 2026, Chapel Restoration Works, Holy Week Schedule",
-    "summary_en": "The Cave of Saint Ignatius in Manresa is hosting an online International Symposium on Spiritual Exercises from June 15–19, 2026. Restoration works are underway at the Chapel of Santa Llúcia (funded by the Barcelona Provincial Council) and on the cave's antechamber mosaic. Holy Week 2026 masses ran on Palm Sunday March 29, Holy Thursday April 2 at 7 pm, and Holy Friday April 3 at 7 pm. A Jesuit pilgrimage from Montserrat to Manresa is held traditionally around March 25.",
-    "relevance": 55,
-    "is_new": false
-  },
-  {
-    "id": "9711c22efc5adcfb",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Cova de Sant Ignasi — Visiting hours / activities",
-    "url": "https://www.covamanresa.cat/en/sanctuary-activities",
-    "region": "catalonia",
-    "tier": "official",
-    "lang": "en",
-    "title": "Cova de Sant Ignasi Manresa — Visiting Hours and Mass Schedule (Summer Hours from March 1)",
-    "summary_en": "The Cave of Saint Ignatius in Manresa is open Monday to Saturday with summer hours (March 1–October 31) of 10 am–1 pm and 4–7 pm, and winter hours (November 1–February 28) of 10 am–1 pm and 3–6 pm. Daily mass runs Monday to Saturday at 12:45 pm from April 8 onwards, suspended during summer (July 1–September 11). The sanctuary is closed on Easter Monday of Resurrection and December 26.",
-    "relevance": 58,
-    "is_new": false
-  },
-  {
     "id": "76eb9e28b9e5765a",
     "detected_at": "2026-06-17T14:44:35+00:00",
     "source_name": "Històries Manresanes — Camí Ignasià (blog)",
@@ -7524,7 +7485,7 @@
     "notify": "quiet",
     "publisher": "Izquierda Unida Aragón",
     "publisher_url": "https://www.iuaragon.com",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3d65b748c7cc4298",
@@ -7541,7 +7502,7 @@
     "notify": "quiet",
     "publisher": "El Punt Avui",
     "publisher_url": "https://www.elpuntavui.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "8ae48973569adef1",
@@ -7558,6 +7519,57 @@
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
+    "is_new": false
+  },
+  {
+    "id": "cb57f9a43452950c",
+    "detected_at": "2026-12-05T15:35:37+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUXR6MkU5RmlTWHlwaWRrbVJiRnpxTktEbHhkVVZkUGJFQmRpRnVaa2lEOUdqNExWczRlZjZxMEp2ODFySWRkQW5Pd0VkT3J5ZGVENWJYZDdpYW9hQ044eUI2MFRpSXY1RXVNMFBIbVdRVTBOeXk4bDJibV9id1JRR1pPSlVTb1QzR0VFOXNobDQzQdIBlwFBVV95cUxQZ19yWjBxVnhFLVl2ZHQxUEdKLWlENUt3NGVqSnRwOVkxWU9zbC0xVkQ5aERZenUweVN3QnBhWWhCMFdTZTM2VWpRVFpZT2tRelRtWEpNbk5JVDR4dTJIbHVpSVp4M3k3N1lLdjRhRFh2ckxza2tLcGlodjExcUdiMDhmYjhMTDZkNmlOUHc5RThhbldncFhj?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "CE Manresa football club 'walks' the Camí Ignasià by team bus (Regió7)",
+    "summary_en": "Regió7 reports that Centre d'Esports Manresa \"does the Camí Ignasià without getting off the coach\" — a promotional angle tied to the club's away trips. No route, accommodation or access information.",
+    "source_text": "El Centre d'Esports Manresa fa el Camí Ignasià sense baixar de l'autocar - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOUXR6MkU5RmlTWHlwaWRrbVJiRnpxTktEbHhkVVZkUGJFQmRpRnVaa2lEOUdqNExWczRlZjZxMEp2ODFySWRkQW5Pd0VkT3J5ZGVENWJYZDdpYW9hQ044eUI2MFRpSXY1RXVNMFBIbVdRVTBOeXk4bDJibV9id1JRR1pPSlVTb1QzR0VFOXNobDQzQdIBlwFBVV95cUxQZ19yWjBxVnhFLVl2ZHQxUEdKLWlENUt3NGVqSnRwOVkxWU9zbC0xVkQ5aERZenUweVN3QnBhWWhCMFdTZTM2VWpRVFpZT2tRelRtWEpNbk5JVDR4dTJIbHVpSVp4M3k3N1lLdjRhRFh2ckxza2tLcGlodjExcUdiMDhmYjhMTDZkNmlOUHc5RThhbldncFhj?oc=5\" target=\"_blank\">El Centre d'Esports Manresa fa el Camí Ignasià sense baixar de l'autocar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2026-12-05)",
+    "relevance": 5,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "is_new": true
+  },
+  {
+    "id": "eb7809e84253ce05",
+    "detected_at": "2026-12-05T15:35:37+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHVXLVpCX2laVENKUTJGbWdQdTZEcUdCc0k1R0pjTWkzSzMwTmtMcm8zM0NKc0RobjVjZERkanF3Mm9ZNEdtcWN5UnhQWGtna0hvR3k0X1d2WXFvZEhqQm5qOVVCbXJIOW9pTXQyLVY3azRVSGdTc3VwMEJybVNEcUREbVZHTll0ZWN6LWNSRVdTQWxpZExxRi1rNFhRb0dYYzdQd0M5am9iMHg0TGVnX3A2UGVPSmM3SmFRYkVJNGpreE5D?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "CE Manresa to promote the city and the Camí Ignasià on its away trips (Nació Digital)",
+    "summary_en": "Nació Digital reports that football club CE Manresa will promote Manresa and the Camí Ignasià during its travels. Tourism promotion only; nothing affecting the walk.",
+    "source_text": "El CE Manresa promocionarà la ciutat i el Camí Ignasià en els seus desplaçaments - Nació Digital\n<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHVXLVpCX2laVENKUTJGbWdQdTZEcUdCc0k1R0pjTWkzSzMwTmtMcm8zM0NKc0RobjVjZERkanF3Mm9ZNEdtcWN5UnhQWGtna0hvR3k0X1d2WXFvZEhqQm5qOVVCbXJIOW9pTXQyLVY3azRVSGdTc3VwMEJybVNEcUREbVZHTll0ZWN6LWNSRVdTQWxpZExxRi1rNFhRb0dYYzdQd0M5am9iMHg0TGVnX3A2UGVPSmM3SmFRYkVJNGpreE5D?oc=5\" target=\"_blank\">El CE Manresa promocionarà la ciutat i el Camí Ignasià en els seus desplaçaments</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nació Digital</font>\n(Published by Nació Digital)\n(Feed publication date: 2026-12-04)",
+    "relevance": 5,
+    "notify": "quiet",
+    "publisher": "Nació Digital",
+    "publisher_url": "https://naciodigital.cat",
+    "is_new": true
+  },
+  {
+    "id": "20a5dc3f7bce224a",
+    "detected_at": "2026-12-05T15:35:37+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZW9uenRnUE9XMk9MRW8tTWFwc3I0WXZKOWFPOXFMOE9LdzNPRXU4ZUpPaGtzOUh4aWUxXzJ6MTdiMjBNdTdybzFLSlk4SFpaVGJHYVh3ZEIzQUMwUG5VRDNZWGR3VFNRZ1FHUVcya1F1Qkx1aF83eDIwTGZNaWsyNnRCdnRWY1lCdm9XczkyRU5FUDNFeGNIZUJTYWRxTXQ3dHNfZWs2a0dtVDBUNlk4d2wwWDBqRUVXNEtkQnNxZWdwYWk1Wnk3ei10OE9GQQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Old 2023 radio piece resurfaced: Mossos charity walk against cancer (radionova.cat)",
+    "summary_en": "radionova.cat audio segment from 9 March 2023 about a Mossos d'Esquadra charity walk for cancer research; a stale resurfacing (feed date 2023-03-09), not news, with no stated bearing on the Camino route.",
+    "source_text": "Mossos presenta la caminada solidària per la lluita contra el càncer al programa Proactives | Àudio - radionova.cat\n<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNZW9uenRnUE9XMk9MRW8tTWFwc3I0WXZKOWFPOXFMOE9LdzNPRXU4ZUpPaGtzOUh4aWUxXzJ6MTdiMjBNdTdybzFLSlk4SFpaVGJHYVh3ZEIzQUMwUG5VRDNZWGR3VFNRZ1FHUVcya1F1Qkx1aF83eDIwTGZNaWsyNnRCdnRWY1lCdm9XczkyRU5FUDNFeGNIZUJTYWRxTXQ3dHNfZWs2a0dtVDBUNlk4d2wwWDBqRUVXNEtkQnNxZWdwYWk1Wnk3ei10OE9GQQ?oc=5\" target=\"_blank\">Mossos presenta la caminada solidària per la lluita contra el càncer al programa Proactives | Àudio</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">radionova.cat</font>\n(Published by radionova.cat)\n(Feed publication date: 2023-03-09)",
+    "relevance": 3,
+    "notify": "quiet",
+    "publisher": "radionova.cat",
+    "publisher_url": "https://www.vilanovainformacio.cat",
     "is_new": true
   }
 ]
