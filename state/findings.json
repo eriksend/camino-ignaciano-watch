@@ -1,44 +1,5 @@
 [
   {
-    "id": "76eb9e28b9e5765a",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Històries Manresanes — Camí Ignasià (blog)",
-    "url": "https://www.historiesmanresanes.cat/",
-    "region": "catalonia",
-    "tier": "blog",
-    "lang": "ca",
-    "title": "Manresa's Medieval Walls and City Gates — Historical Overview",
-    "summary_en": "Catalan blog post from Històries Manresanes surveys the history of Manresa's medieval walls, from 10th-century origins to 19th-century demolition, cataloging the eight original city gates. The Torre de Sobrerroca is the most visible surviving remnant. Historical background on the destination city, not a walking guide.",
-    "relevance": 13,
-    "is_new": false
-  },
-  {
-    "id": "e62f7dc20ab8afad",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNDR5LXR3Wnl1ZXpFbDBfajNtblRSSXA1ZDZ6cXQwS215X0dXV1lmZ0xMaG1zTXRYb1hSdVdxSnBpWGx4bnhPZlU4NVVUV2pGUnpQWkNXNGswdUplanpTOVlFMVdBOS1DWXljWndMd2ZqNGpMZmpTNGxpNGxIQVYxalUtLU9qT01jZWhiUnJicVQ3SVBMRVhUUXJtMkZpOWdJZjRpR09tT0NJSERtTmJ3VjdWcnVCMWEtMXZPY0Y0RdIBxAFBVV95cUxQTUVHNDIzaGdBcUVLSGJQQkkzN1JUSTFUTnBBRHRSUWZLc2I2UFczY0FRd1dDVU1oQ1dUZUJsMzk1eHhFeFhVMHh6MHhXeFUxUURja3NwZlZjQVotZS1wU3lqOTU4cE9Dc25nLUI4QXZBOE80d19LMnREbU9FMERINnNvRzRIdjBGTlQ2OFRBQXJhZ19sZkltYVIxU2ktWU42Wm5mS2hJOGVkWU5VbjlGVldxNTJBQXd6TWxYV21oWmpiQ1Bq?oc=5",
-    "region": "basque",
-    "tier": "social",
-    "lang": "es",
-    "title": "Maillot Magazine — Pachamama Cycling Contest to Ride Camino Ignaciano in Euskadi",
-    "summary_en": "Maillot Magazine reports that Pachamama Cycling is running a contest giving participants the chance to cycle the Camino Ignaciano through Euskadi on a new Orbea Terra bike. This is a cycling promotion and not relevant to walking pilgrims.",
-    "relevance": 4,
-    "is_new": false
-  },
-  {
-    "id": "2123b993a46fde0a",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "Google News — \"Ignatian Camino\" (EN)",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTU3dMOE5FbmtKanYyNW9CVkVQeloxRWlBN0I5eUIzblhTanV3YlNXZmVKajhQdnp0RnJ3eDZETnU3TGoxaFo0VjN3X05kZXBwdy15OEhsN1lMTkxxQkRrWEtKZ2ZsMkdwVms0?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "en",
-    "title": "Ateneo de Manila University — 'One-ing with the Community' Article (Off-Topic)",
-    "summary_en": "A Google News result for 'Ignatian Camino' surfaced an article from Ateneo de Manila University about a community engagement event. The content is not related to the Camino Ignaciano walking route in Spain.",
-    "relevance": 3,
-    "is_new": false
-  },
-  {
     "id": "d0675006a5a642b3",
     "detected_at": "2026-06-17T14:44:35+00:00",
     "source_name": "SDI Companions / Jesuit Schools Network (discovered)",
@@ -7536,7 +7497,7 @@
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "eb7809e84253ce05",
@@ -7553,7 +7514,7 @@
     "notify": "quiet",
     "publisher": "Nació Digital",
     "publisher_url": "https://naciodigital.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "20a5dc3f7bce224a",
@@ -7570,6 +7531,57 @@
     "notify": "quiet",
     "publisher": "radionova.cat",
     "publisher_url": "https://www.vilanovainformacio.cat",
+    "is_new": false
+  },
+  {
+    "id": "5bd5ff218793f647",
+    "detected_at": "2026-12-07T15:35:44+00:00",
+    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjA4blE2c3I0MWlONnhoc25tUndQVUZnNmJSc1FjM3J0R19zSldaRXBsc1dCZFYtd0hPakFLOWtEbko4QWtqbFZ4OXJYUURSV19feGZTaDVrbGpqU1pJdUNab2JlMFFhdU5OMXpSTHFHTFZIZFJLT2VKUFRDc2tOZndQXzBzeDc4UzZzTEFhNnZ0REZjQ1kxMTdmbnpDRzJRYnpPeF9FclF2aXZFSE5GcFg2TDR2MVZwTTRmRXo5cw?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "es",
+    "title": "Stale resurfacing: EFEAgro 2020 feature on the Camino Ignaciano's 500th anniversary",
+    "summary_en": "EFEAgro piece describing the Camino Ignaciano as a cultural and scenic gem preparing for its half-millennium. Feed publication date is 2020-10-18, so this is an old article resurfaced by Google News, not news.",
+    "source_text": "El Camino Ignaciano, una joya cultural y paisajística que se prepara para su medio milenio de historia - EFEAgro\n<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjA4blE2c3I0MWlONnhoc25tUndQVUZnNmJSc1FjM3J0R19zSldaRXBsc1dCZFYtd0hPakFLOWtEbko4QWtqbFZ4OXJYUURSV19feGZTaDVrbGpqU1pJdUNab2JlMFFhdU5OMXpSTHFHTFZIZFJLT2VKUFRDc2tOZndQXzBzeDc4UzZzTEFhNnZ0REZjQ1kxMTdmbnpDRzJRYnpPeF9FclF2aXZFSE5GcFg2TDR2MVZwTTRmRXo5cw?oc=5\" target=\"_blank\">El Camino Ignaciano, una joya cultural y paisajística que se prepara para su medio milenio de historia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EFEAgro</font>\n(Published by EFEAgro)\n(Feed publication date: 2020-10-18)",
+    "relevance": 8,
+    "notify": "quiet",
+    "publisher": "EFEAgro",
+    "publisher_url": "https://efeagro.com",
+    "is_new": true
+  },
+  {
+    "id": "ff49b1b95f3451c5",
+    "detected_at": "2026-12-07T15:35:44+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3lBYkM5VC1iV3BMN0Jzd0tmN0FJS2tVdFQ0ODRKd3ZJVjVNemZ5WUpaT3djWk1GZGNCcC1pUjhhNzl1cWpPeDRjaXRoUElhSy13TmFncGowTVVMeDFRSHlOZzlUdG5tVHVxZnRBa1JsNG9Id1NwYU5fdDZ3MElkZ3VueTNVTnR5OVhoZ2J3ellWd2lHQmZPSFNsVUFkT1Jsa3J2ZE82MTJSSWVEMmJtZHpNQW0zZGM1eEVKLXRxUmdEZl8xZGUtRUpfV2RhaS1kNGg2RlY3ZFlVRzh6OWx2U3RUMHh2U3ZudU9nLVl3?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Casino de Manresa exhibits work of photographer Rosalina Camps (off-topic)",
+    "summary_en": "Nació Digital reports the Casino de Manresa is showcasing the work of Rosalina Camps, a photographer who defied conventions. Cultural news from Manresa with no bearing on walking the route.",
+    "source_text": "El Casino de Manresa reivindica l'obra de Rosalina Camps, una fotògrafa que va desafiar les convencions - Nació Digital\n<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3lBYkM5VC1iV3BMN0Jzd0tmN0FJS2tVdFQ0ODRKd3ZJVjVNemZ5WUpaT3djWk1GZGNCcC1pUjhhNzl1cWpPeDRjaXRoUElhSy13TmFncGowTVVMeDFRSHlOZzlUdG5tVHVxZnRBa1JsNG9Id1NwYU5fdDZ3MElkZ3VueTNVTnR5OVhoZ2J3ellWd2lHQmZPSFNsVUFkT1Jsa3J2ZE82MTJSSWVEMmJtZHpNQW0zZGM1eEVKLXRxUmdEZl8xZGUtRUpfV2RhaS1kNGg2RlY3ZFlVRzh6OWx2U3RUMHh2U3ZudU9nLVl3?oc=5\" target=\"_blank\">El Casino de Manresa reivindica l'obra de Rosalina Camps, una fotògrafa que va desafiar les convencions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nació Digital</font>\n(Published by Nació Digital)\n(Feed publication date: 2026-11-10)",
+    "relevance": 5,
+    "notify": "quiet",
+    "publisher": "Nació Digital",
+    "publisher_url": "https://naciodigital.cat",
+    "is_new": true
+  },
+  {
+    "id": "448b19338255e7f8",
+    "detected_at": "2026-12-07T15:35:44+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTIzTW9UVHhQa1BKZnR3QnZ3UXd0cC1tbkZOMElUSGRxai02aGREd0xtaS12aTZFNTZCdVlUMk80U29pRUtYSloyV3hPZ2duRkU3WTBVN0ZWNUtIckFTN3JJbzZmbkYxdVROU2pIcnFCazQxMjVzSmhBY29lcXBfYlYtSkM1bnZhZHhBVnB1c3BNR0lHbS1BbkJETQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Regió7 opinion column 'L'Adreçador' of 21 November 2026 by Galdric Sala",
+    "summary_en": "Regió7 lists an opinion column, L'Adreçador of 21 November 2026 by Galdric Sala; the feed entry gives no content tying it to the route. No planning-relevant information.",
+    "source_text": "L’Adreçador del 21 de novembre del 2026, per Galdric Sala - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTIzTW9UVHhQa1BKZnR3QnZ3UXd0cC1tbkZOMElUSGRxai02aGREd0xtaS12aTZFNTZCdVlUMk80U29pRUtYSloyV3hPZ2duRkU3WTBVN0ZWNUtIckFTN3JJbzZmbkYxdVROU2pIcnFCazQxMjVzSmhBY29lcXBfYlYtSkM1bnZhZHhBVnB1c3BNR0lHbS1BbkJETQ?oc=5\" target=\"_blank\">L’Adreçador del 21 de novembre del 2026, per Galdric Sala</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2026-11-21)",
+    "relevance": 5,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
     "is_new": true
   }
 ]
