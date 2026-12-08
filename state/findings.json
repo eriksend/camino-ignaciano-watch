@@ -1,18 +1,5 @@
 [
   {
-    "id": "d0675006a5a642b3",
-    "detected_at": "2026-06-17T14:44:35+00:00",
-    "source_name": "SDI Companions / Jesuit Schools Network (discovered)",
-    "url": "https://www.sdicompanions.org/product/camino-pilgrimage-to-spain-2026/",
-    "region": "whole",
-    "tier": "discovered",
-    "lang": "en",
-    "title": "Two Organized Ignatian Camino Pilgrimages Planned for 2026 — Spring and Summer",
-    "summary_en": "SDI Companions is running an organized Ignatian Camino pilgrimage from March 16–26, 2026 (Bilbao to Barcelona). The Jesuit Schools Network pilgrimage runs July 21–31, 2026, but the 2026 roster is reported as full with a waiting list. Both are guided group walks; independent pilgrims are unaffected but may find the route more trafficked in those windows.",
-    "relevance": 50,
-    "is_new": false
-  },
-  {
     "id": "6490b723c914bb34",
     "detected_at": "2026-06-18T14:36:56Z",
     "source_name": "Google News — \"Camino Ignaciano\" (ES)",
@@ -7548,7 +7535,7 @@
     "notify": "quiet",
     "publisher": "EFEAgro",
     "publisher_url": "https://efeagro.com",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ff49b1b95f3451c5",
@@ -7565,7 +7552,7 @@
     "notify": "quiet",
     "publisher": "Nació Digital",
     "publisher_url": "https://naciodigital.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "448b19338255e7f8",
@@ -7582,6 +7569,23 @@
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
+    "is_new": false
+  },
+  {
+    "id": "dc8bb3b3f4713d22",
+    "detected_at": "2026-12-08T15:35:35+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFJocVp0V0V1WGJqc2daUEpQMC0wdDcyUWFPb2x6dm5UcDB0dGhiQjlZaXRFYnU5Yl9IVU1kdExGSnRaVktBaGVXcldmajYtck1vSEVlLW0yY2tNRWtVcjM5N2RjYzljWUhNR09OVEJEQVFUWWR1UG1TNlRpZzN6bXVSMA?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Nova Tàrrega: devotion to Saint Peter Claver in Verdú (old 2024 article)",
+    "summary_en": "Nova Tàrrega published a piece titled \"Devotion to Saint Peter Claver in Verdú\"; the feed gives only the headline. Its feed publication date is 2024-03-04, so this is a stale resurfacing of an old article, not news, with no stated bearing on the route.",
+    "source_text": "Devoció a sant Pere Claver a Verdú - Nova Tàrrega\n<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFJocVp0V0V1WGJqc2daUEpQMC0wdDcyUWFPb2x6dm5UcDB0dGhiQjlZaXRFYnU5Yl9IVU1kdExGSnRaVktBaGVXcldmajYtck1vSEVlLW0yY2tNRWtVcjM5N2RjYzljWUhNR09OVEJEQVFUWWR1UG1TNlRpZzN6bXVSMA?oc=5\" target=\"_blank\">Devoció a sant Pere Claver a Verdú</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nova Tàrrega</font>\n(Published by Nova Tàrrega)\n(Feed publication date: 2024-03-04)",
+    "relevance": 7,
+    "notify": "quiet",
+    "publisher": "Nova Tàrrega",
+    "publisher_url": "https://www.novatarrega.cat",
     "is_new": true
   }
 ]
