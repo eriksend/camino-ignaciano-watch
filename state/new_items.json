@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "source_name": "Aragón — Niveles de alerta (INFOAR/NAPIF doctrine)",
+    "url": "https://www.aragon.es/prevencion-y-extincion-de-incendios-forestales/niveles-de-alerta",
+    "region": "aragon",
+    "tier": "official",
+    "lang": "es",
+    "weight": 1.0,
+    "notify": "quiet",
+    "text": "Última actualización: 11/12/2026\nElaboración cofinanciada con fondos Feader a través de la intervención ARA68812 “Inversiones en prevención de daños forestales” en su Importe unitario ARA68812_06 “Planificación, estudios y proyectos” del Plan Estratégico de la PAC de España 2023 – 2027."
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVRGZ1NkNEVoMGZXeEVnWlAtZmZkX3gwbERnX0VjX3EyVW9md1ZoYkNka01tWTM0YVZZaTJUdUhnRkNEbUlLOXo3emNTSnUyMHd4bVpVa3RTYjlTZlRoazBwQXl4dDdZV0I1QUhVbEYwNWxWdjVhZ0QyVlFXX25Ma0RTS0w4YllJSUVXaUZ4QmdhRWR5SXfSAZsBQVVfeXFMTk9uaWVIUnk4Wl9sbHNtdlVFNUhzME8zdXhVRVhjT0NkRmN1VUtkRFZCdmFBNXhuQ3VYemMyX05ENnZ3ZjJXZm5vOEplMzRFdC0tWGswcXZIemNYaFFOUzJyT0tKN25Hcy1HU0RpZUlTc0E3RFctd0Z2VjVvcHhqM3ZOWGtVR1dhYjdtYTg0c1dHR3VCWXdOcTFGY3c?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "text": "El Camí Ignasià avança a Fitur un projecte amb deu destinacions diferents - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVRGZ1NkNEVoMGZXeEVnWlAtZmZkX3gwbERnX0VjX3EyVW9md1ZoYkNka01tWTM0YVZZaTJUdUhnRkNEbUlLOXo3emNTSnUyMHd4bVpVa3RTYjlTZlRoazBwQXl4dDdZV0I1QUhVbEYwNWxWdjVhZ0QyVlFXX25Ma0RTS0w4YllJSUVXaUZ4QmdhRWR5SXfSAZsBQVVfeXFMTk9uaWVIUnk4Wl9sbHNtdlVFNUhzME8zdXhVRVhjT0NkRmN1VUtkRFZCdmFBNXhuQ3VYemMyX05ENnZ3ZjJXZm5vOEplMzRFdC0tWGswcXZIemNYaFFOUzJyT0tKN25Hcy1HU0RpZUlTc0E3RFctd0Z2VjVvcHhqM3ZOWGtVR1dhYjdtYTg0c1dHR3VCWXdOcTFGY3c?oc=5\" target=\"_blank\">El Camí Ignasià avança a Fitur un projecte amb deu destinacions diferents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2026-01-23)"
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDNjdkNCS3IwNlJEM3ZUZWd4UlYzcFFIN2R3dkpnRUhqYXBueWMzOGRQVTh5cXdsTDliQW9JbGtDeWo5aXowNlQyTHVJV2duemY0anhOZVhJTUJvaEdfY1F5bktMUXlPMUVvUW9RNTkyYUlDWTF4VXMzNmlGV0hqMU1LUFBpc1B3cjRGak1ZVWRQY00tT3Fib1lYRkpWRjJtOFB5bXQweXRzX2FzZXJqM2hPWQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "Catalunya Cristiana",
+    "publisher_url": "https://www.catalunyacristiana.cat",
+    "text": "“Ignasi no va retenir la gràcia per a ell sinó que en va fer do per als altres” - Catalunya Cristiana\n<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDNjdkNCS3IwNlJEM3ZUZWd4UlYzcFFIN2R3dkpnRUhqYXBueWMzOGRQVTh5cXdsTDliQW9JbGtDeWo5aXowNlQyTHVJV2duemY0anhOZVhJTUJvaEdfY1F5bktMUXlPMUVvUW9RNTkyYUlDWTF4VXMzNmlGV0hqMU1LUFBpc1B3cjRGak1ZVWRQY00tT3Fib1lYRkpWRjJtOFB5bXQweXRzX2FzZXJqM2hPWQ?oc=5\" target=\"_blank\">“Ignasi no va retenir la gràcia per a ell sinó que en va fer do per als altres”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Cristiana</font>\n(Published by Catalunya Cristiana)\n(Feed publication date: 2022-11-14)"
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjZYQkJBajR3UXd5ZVpMY2N3a2ZSWXJfNi1BUnNHaDBZTVg3enNVcjhZaGNsYXY4T19ibTFsRGhtcWN6VC1jZTJtWWFpVGZXNWFXMUlxdU9sSnQzTTZuWk5GSlZqSTdSWVRIdF9SbEJ2UTNqVEtTNXJMRndMaGE3VkdmVE1WY2RqTXNDdUQ2c0hmaDBZaC1sTUNDdFZyWlgxTVRkU293OVg0cm5Xb1NabXV5bjVKWDMxQjlvZ1lUb0pwa1l6SDFR?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "Nació Digital",
+    "publisher_url": "https://naciodigital.cat",
+    "text": "La Ignasiana tornarà el 20 de setembre amb recorreguts adaptats a tots els nivells | Manresa - Nació Digital\n<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjZYQkJBajR3UXd5ZVpMY2N3a2ZSWXJfNi1BUnNHaDBZTVg3enNVcjhZaGNsYXY4T19ibTFsRGhtcWN6VC1jZTJtWWFpVGZXNWFXMUlxdU9sSnQzTTZuWk5GSlZqSTdSWVRIdF9SbEJ2UTNqVEtTNXJMRndMaGE3VkdmVE1WY2RqTXNDdUQ2c0hmaDBZaC1sTUNDdFZyWlgxTVRkU293OVg0cm5Xb1NabXV5bjVKWDMxQjlvZ1lUb0pwa1l6SDFR?oc=5\" target=\"_blank\">La Ignasiana tornarà el 20 de setembre amb recorreguts adaptats a tots els nivells | Manresa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nació Digital</font>\n(Published by Nació Digital)\n(Feed publication date: 2025-06-02)"
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnJIbGUtTWNURmo3T2FkemJnREVVUm01cHlNcE5UTEtXY1dKUF9KTU5NdnRSTl9tenJ0T2NkNHloN2hHWTZKdFVZSW5GalFtZ3N2N0pPd3VSUWlyTEo3U3Y1OEN6c1JOeV9URzlMb2JoVWxPUGxoWi1reE1Dc1lmRXhwdjlaMzdmbmg5VXJB0gGTAUFVX3lxTE9MdFRoc0x4bU5rSG9aUEFxR1BVSks1Z3FNcXB2b0ZwM0Zxb1NIMkctZVhVTlI0azRwajhQTFJRM2g0a2JoVXBhOTJhMnVuakozdDlDblp0djBpUmJtTkhXZ2VRSVpMVENPTzBqQVpHeWtTUUwwZnNiRFNrRm1HeGpfVmpqUkNZRUZHajRkWXktc284RQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "text": "La Víbria, la Mulassa i el Drac podrien ballar l’any vinent amb la imatgeria - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnJIbGUtTWNURmo3T2FkemJnREVVUm01cHlNcE5UTEtXY1dKUF9KTU5NdnRSTl9tenJ0T2NkNHloN2hHWTZKdFVZSW5GalFtZ3N2N0pPd3VSUWlyTEo3U3Y1OEN6c1JOeV9URzlMb2JoVWxPUGxoWi1reE1Dc1lmRXhwdjlaMzdmbmg5VXJB0gGTAUFVX3lxTE9MdFRoc0x4bU5rSG9aUEFxR1BVSks1Z3FNcXB2b0ZwM0Zxb1NIMkctZVhVTlI0azRwajhQTFJRM2g0a2JoVXBhOTJhMnVuakozdDlDblp0djBpUmJtTkhXZ2VRSVpMVENPTzBqQVpHeWtTUUwwZnNiRFNrRm1HeGpfVmpqUkNZRUZHajRkWXktc284RQ?oc=5\" target=\"_blank\">La Víbria, la Mulassa i el Drac podrien ballar l’any vinent amb la imatgeria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2022-08-31)"
+  }
+]

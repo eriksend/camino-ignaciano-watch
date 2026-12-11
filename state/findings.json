@@ -1,70 +1,5 @@
 [
   {
-    "id": "f40217dcc0997d41",
-    "detected_at": "2026-06-18T14:36:56Z",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTTY2U0d0T1ExcjRBMmM1OUloV09pQ1lucGVjVlQxbi0yUFdUQ2FobGQ0Sm9HVWlwdmMyV1dmc1N6RXNRZEtjRkpiM2RJa3ZYTFM4dUtjajdqY0pzcVdhZWRBZDhSU2FkZ2xHcW5wR0ZLVmEtNFh1SlRqZDk1ZVZKYmJEQ2xfazIxNmtwNXEtUWsxd9IBlwFBVV95cUxObGxYajE3cTRPLUoxQ2FEdFlFVnBhVTFLWjdPbVB4MTJodzh0ZmtfY3FCOXZJRjhBN1lGc0lGZWFBZTB4YzFrMmdWUno5TzVKV09UV3p4Qi1pSUZnbFE5VEZJTGxvXzFCOEpXMDFPS3EzZlJJZ2pYVTY0NGI0RmQ4RFBnNzJqeVBjcmlqWTR6Z3hiU2JIMDJ3?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "es",
-    "title": "Film 'El camino ignaciano' — St. Ignatius of Loyola's route after his conversion — El Debate",
-    "summary_en": "El Debate covers a film titled 'El camino ignaciano' documenting the itinerary of Saint Ignatius of Loyola following his conversion. This is a cultural/media piece about the route's history and is not a practical planning resource for pilgrims.",
-    "relevance": 14,
-    "is_new": false
-  },
-  {
-    "id": "b59bcc945b1761e3",
-    "detected_at": "2026-06-19T14:38:26Z",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOTI0NXJ6aXlNZkNCZ2pqWHgwSmRGLVVHVy1Bb181cnBZbXNEdXJRMEJ3eUhNLVRvRk0zQmxtaHNGMDY1TXM3S29EV3JvVTBXOTJTVmR5SVBPMUV2Q0NwNXloS19jZThwUC1rLXhoRDUybm9wWWpTTkl5WHF6U1ZNbXMyeUNrdWl5STRCVHdvWkdsVVdiOWhlSU5ibC1RZDB6eEZoRlJOMkItRGxyREFTclpfNG13aU9JSEJKYTM1dTVVcndab2phUkFCMFBFcHVES3Y2OUYzNzbSAdgBQVVfeXFMUDkyNDVyeml5TWZDQmdqalh4MEpkRi1VR1ctQW9fNXJwWW1zRHVyUTBCd3lITS1Ub0ZNM0JsbWhzRjA2NU1zN0tvRFdyb1UwVzkyU1ZkeUlQTzFFdkNDcDV5aEtfY2U4cFAtay14aEQ1Mm5vcFlqU05JeVhxelNWTW1zMnlDa3VpeUk0QlR3b1pHbFVXYjloZUlOYmwtUWQwenhGaEZSTjJCLURsckRBU3JaXzRtd2lPSUhCSmEzNXU1VXJ3Wm9qYVJBQjBQRXB1REt2NjlGMzc2?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "es",
-    "title": "Off-topic: Lleida joins European EUniverCities university network",
-    "summary_en": "An article from La Paeria (Lleida city council) announces that Lleida has joined the EUniverCities European university network. This has no relevance to the Camino Ignaciano pilgrimage route.",
-    "relevance": 0,
-    "is_new": false
-  },
-  {
-    "id": "7ea17a8d8207bd1a",
-    "detected_at": "2026-06-19T14:38:26Z",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0JoNEk1TE96bnQ5RW93MjByNHotMHZjOGl4cmgtVFhCamw1eVphU25kZHFLTGZUZzI2MUczT2czbkdiZjRBTURXM3dIN3ZOSU94Mm43VFQ5eTBoRlpXdHZhMVRNVkxUQVYwcXJPcXJ4b0kxTU1SemozdEZiWUItWTlmMkRoRkhiek4tYjVXUTFxNFRVS3lxaGdRVDRnOVJrazlDVV8xLVdxSnVoSldPU3I1VlJRNko2OGVYQ094VzM5Mm9OMV94V9IBzgFBVV95cUxQa2MzTGd5LUc1WGpBLTRtTFBYNURFV0VjbUpoRnV5bFVRMkVYRkJ1T1ZGTHBBYVB0Um9Bak9feDJOSzctU19SSkpfaEtodTBEWjRCVzE4Q2lldVB2LVFYZWM0RHl2QWIxMHdSbWJobnRTc3Y0T2JQSXAxdEtLVnNIcE9rc1c3T0N4WlMxSVBNVDZnVk55d2xSdjhHZDFzSS1JS1hyZThCV3NHSktqOFlLWFpIX29kWFR6dFV3djl4emQzdHZIcmplS0hEN0lwZw?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "es",
-    "title": "Azpeitia and Azkoitia promote Camino Ignaciano at Fitur tourism fair",
-    "summary_en": "El Diario Vasco reports that the municipalities of Azpeitia and Azkoitia — located at the start of the Camino Ignaciano in the Basque Country — promoted the route at the Fitur international tourism fair in Madrid. No new practical planning information is provided.",
-    "relevance": 14,
-    "is_new": false
-  },
-  {
-    "id": "6637bc53d07d01e6",
-    "detected_at": "2026-06-20T14:37:43Z",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2VEck1pS29VRld3RWMtUk5DUHRhbFhmUllrZUdvYzNueXVNTmpmakswM09iOUlfSHl0TFJpNGtSYnEwblhnRmp2VFNhb2RXUG41VnZtbEVwOExzUWRubzZlOHhOc0d5OUstcFdwMDlYcFJfelFfVVRvalVrM0xjSjg4SU5ZU2U1R19WUEdxNFlldjQyc3pfa2x2QlRsSHhiOTh4UlA5TFNDbll2NXRMZ1JVc2UxUjRvSkUwM2xoUW9oWTZZ0gHKAUFVX3lxTE9Va3IwWEdyZFhFZkJlWXRPSk03c3FXcjhSZGc3ZmJvMWZENkFuTEE2X1RHN1Qta3N1NjgyS010X3lUcGpyczBQQkw1WFZRaEhHSS0xcTZSV0xTM05DcjBLMGNGT1JyTEgwS1pWYmxjLTJUT1VRTHJZVUo5MzFGVnJxTUhaUFZHb3hxSm9Ja2ExbTdrM1RRZWtrcm85RUJYVkdLUHY5WElQSlZ3cGhPSlI0bzNhZW5Gdmc0R1lDNEMxU2c5ampJWmtmUnc?oc=5",
-    "region": "rioja",
-    "tier": "social",
-    "lang": "es",
-    "title": "Alfaro focuses its brand on de-seasonalized interior tourism",
-    "summary_en": "Alfaro (La Rioja), a stage town on the Camino Ignaciano, is promoting itself as a year-round interior tourism destination. The strategy targets visitors outside peak summer season, which could benefit spring pilgrims.",
-    "relevance": 18,
-    "is_new": false
-  },
-  {
-    "id": "a9ea4d5cbeaaa673",
-    "detected_at": "2026-06-20T14:37:43Z",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0JoNEk1TE96bnQ5RW93MjByNHotMHZjOGl4cmgtVFhCamw1eVphU25kZHFLTGZUZzI2MUczT2czbkdiZjRBTURXM3dIN3ZOSU94Mm43VFQ5eTBoRlpXdHZhMVRNVkxUQVYwcXJPcXJ4b0kxTU1SemozdEZiWUItWTlmMkRoRkhiek4tYjVXUTFxNFRVS3lxaGdRVDRnOVJrazlDVV8xLVdxSnVoSldPU3I1VlJRNko2OGVYQ094VzM5Mm9OMV94V9IBzgFBVV95cUxQa2MzTGd5LUc1WGpBLTRtTFBYNURFV0VjbUpoRnV5bFVRMkVYRkJ1T1ZGTHBBYVB0Um9Bak9feDJOSzctU19SSkpfaEtodTBEWjRCVzE4Q2lldVB2LVFYZWM0RHl2QWIxMHdSbWJobnRTc3Y0T2JQSXAxdEtLVnNIcE9rc1c3T0N4WlMxSVBNVDZnVk55d2xSdjhHZDFzSS1JS1hyZThCV3NHSktqOFlLWFpIX29kWFR6dFV3djl4emQzdHZIcmplS0hEN0lwZw?oc=5",
-    "region": "basque",
-    "tier": "social",
-    "lang": "es",
-    "title": "Azpeitia and Azkoitia strengthen Camino Ignaciano positioning at FITUR",
-    "summary_en": "The Basque municipalities of Azpeitia and Azkoitia — start of the Camino Ignaciano near Loyola — reinforced the route's presence at FITUR. Their joint stand highlighted the Camino as a draw for inland tourism.",
-    "relevance": 22,
-    "is_new": false
-  },
-  {
     "id": "b83f7988a6e96a8a",
     "detected_at": "2026-06-20T14:37:43Z",
     "source_name": "Google News — \"Camino Ignaciano\" (ES)",
@@ -7564,7 +7499,7 @@
     "notify": "quiet",
     "publisher": "Nació Digital",
     "publisher_url": "https://naciodigital.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "e37159b97569098b",
@@ -7581,7 +7516,7 @@
     "notify": "quiet",
     "publisher": "Nació Digital",
     "publisher_url": "https://naciodigital.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "1ac6f18078d965f7",
@@ -7598,6 +7533,89 @@
     "notify": "quiet",
     "publisher": "El Punt Avui",
     "publisher_url": "https://www.elpuntavui.cat",
+    "is_new": false
+  },
+  {
+    "id": "2a0883dec67ee978",
+    "detected_at": "2026-12-11T15:35:45+00:00",
+    "source_name": "Aragón — Niveles de alerta (INFOAR/NAPIF doctrine)",
+    "url": "https://www.aragon.es/prevencion-y-extincion-de-incendios-forestales/niveles-de-alerta",
+    "region": "aragon",
+    "tier": "official",
+    "lang": "es",
+    "title": "Aragón fire-alert levels page: only the 'last updated' date changed (11/12/2026)",
+    "summary_en": "The Aragón government's fire-alert levels page shows a new 'Última actualización: 11/12/2026' stamp and EAFRD co-funding boilerplate; no change to the alert-level rules. Re-extraction churn, not news.",
+    "source_text": "Última actualización: 11/12/2026\nElaboración cofinanciada con fondos Feader a través de la intervención ARA68812 “Inversiones en prevención de daños forestales” en su Importe unitario ARA68812_06 “Planificación, estudios y proyectos” del Plan Estratégico de la PAC de España 2023 – 2027.",
+    "relevance": 3,
+    "notify": "quiet",
+    "is_new": true
+  },
+  {
+    "id": "e420483d17c98571",
+    "detected_at": "2026-12-11T15:35:45+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVRGZ1NkNEVoMGZXeEVnWlAtZmZkX3gwbERnX0VjX3EyVW9md1ZoYkNka01tWTM0YVZZaTJUdUhnRkNEbUlLOXo3emNTSnUyMHd4bVpVa3RTYjlTZlRoazBwQXl4dDdZV0I1QUhVbEYwNWxWdjVhZ0QyVlFXX25Ma0RTS0w4YllJSUVXaUZ4QmdhRWR5SXfSAZsBQVVfeXFMTk9uaWVIUnk4Wl9sbHNtdlVFNUhzME8zdXhVRVhjT0NkRmN1VUtkRFZCdmFBNXhuQ3VYemMyX05ENnZ3ZjJXZm5vOEplMzRFdC0tWGswcXZIemNYaFFOUzJyT0tKN25Hcy1HU0RpZUlTc0E3RFctd0Z2VjVvcHhqM3ZOWGtVR1dhYjdtYTg0c1dHR3VCWXdOcTFGY3c?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Regió7 (Jan 2026, stale): Camí Ignasià presents ten-destination project at Fitur",
+    "summary_en": "Regió7 reported that the Camí Ignasià presented a project involving ten different destinations at the Fitur tourism fair. Feed date 2026-01-23 — an old article resurfaced, tourism promotion only.",
+    "source_text": "El Camí Ignasià avança a Fitur un projecte amb deu destinacions diferents - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVRGZ1NkNEVoMGZXeEVnWlAtZmZkX3gwbERnX0VjX3EyVW9md1ZoYkNka01tWTM0YVZZaTJUdUhnRkNEbUlLOXo3emNTSnUyMHd4bVpVa3RTYjlTZlRoazBwQXl4dDdZV0I1QUhVbEYwNWxWdjVhZ0QyVlFXX25Ma0RTS0w4YllJSUVXaUZ4QmdhRWR5SXfSAZsBQVVfeXFMTk9uaWVIUnk4Wl9sbHNtdlVFNUhzME8zdXhVRVhjT0NkRmN1VUtkRFZCdmFBNXhuQ3VYemMyX05ENnZ3ZjJXZm5vOEplMzRFdC0tWGswcXZIemNYaFFOUzJyT0tKN25Hcy1HU0RpZUlTc0E3RFctd0Z2VjVvcHhqM3ZOWGtVR1dhYjdtYTg0c1dHR3VCWXdOcTFGY3c?oc=5\" target=\"_blank\">El Camí Ignasià avança a Fitur un projecte amb deu destinacions diferents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2026-01-23)",
+    "relevance": 7,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "is_new": true
+  },
+  {
+    "id": "0829ea868d0061dd",
+    "detected_at": "2026-12-11T15:35:45+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDNjdkNCS3IwNlJEM3ZUZWd4UlYzcFFIN2R3dkpnRUhqYXBueWMzOGRQVTh5cXdsTDliQW9JbGtDeWo5aXowNlQyTHVJV2duemY0anhOZVhJTUJvaEdfY1F5bktMUXlPMUVvUW9RNTkyYUlDWTF4VXMzNmlGV0hqMU1LUFBpc1B3cjRGak1ZVWRQY00tT3Fib1lYRkpWRjJtOFB5bXQweXRzX2FzZXJqM2hPWQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Catalunya Cristiana (Nov 2022, stale): reflection on Ignatius sharing grace with others",
+    "summary_en": "Catalunya Cristiana piece titled \"Ignatius did not keep grace for himself but made it a gift for others\". Feed date 2022-11-14 — a years-old devotional article resurfaced, no route information.",
+    "source_text": "“Ignasi no va retenir la gràcia per a ell sinó que en va fer do per als altres” - Catalunya Cristiana\n<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDNjdkNCS3IwNlJEM3ZUZWd4UlYzcFFIN2R3dkpnRUhqYXBueWMzOGRQVTh5cXdsTDliQW9JbGtDeWo5aXowNlQyTHVJV2duemY0anhOZVhJTUJvaEdfY1F5bktMUXlPMUVvUW9RNTkyYUlDWTF4VXMzNmlGV0hqMU1LUFBpc1B3cjRGak1ZVWRQY00tT3Fib1lYRkpWRjJtOFB5bXQweXRzX2FzZXJqM2hPWQ?oc=5\" target=\"_blank\">“Ignasi no va retenir la gràcia per a ell sinó que en va fer do per als altres”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Cristiana</font>\n(Published by Catalunya Cristiana)\n(Feed publication date: 2022-11-14)",
+    "relevance": 2,
+    "notify": "quiet",
+    "publisher": "Catalunya Cristiana",
+    "publisher_url": "https://www.catalunyacristiana.cat",
+    "is_new": true
+  },
+  {
+    "id": "ce0c9a0f83ab9efb",
+    "detected_at": "2026-12-11T15:35:45+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjZYQkJBajR3UXd5ZVpMY2N3a2ZSWXJfNi1BUnNHaDBZTVg3enNVcjhZaGNsYXY4T19ibTFsRGhtcWN6VC1jZTJtWWFpVGZXNWFXMUlxdU9sSnQzTTZuWk5GSlZqSTdSWVRIdF9SbEJ2UTNqVEtTNXJMRndMaGE3VkdmVE1WY2RqTXNDdUQ2c0hmaDBZaC1sTUNDdFZyWlgxTVRkU293OVg0cm5Xb1NabXV5bjVKWDMxQjlvZ1lUb0pwa1l6SDFR?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Nació Digital (Jun 2025, stale): La Ignasiana returns 20 September with routes for all levels",
+    "summary_en": "Nació Digital (Manresa) reported that the La Ignasiana event would return on 20 September with routes adapted to all levels. Feed date 2025-06-02 — old article about a past event, not relevant to a spring walk.",
+    "source_text": "La Ignasiana tornarà el 20 de setembre amb recorreguts adaptats a tots els nivells | Manresa - Nació Digital\n<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjZYQkJBajR3UXd5ZVpMY2N3a2ZSWXJfNi1BUnNHaDBZTVg3enNVcjhZaGNsYXY4T19ibTFsRGhtcWN6VC1jZTJtWWFpVGZXNWFXMUlxdU9sSnQzTTZuWk5GSlZqSTdSWVRIdF9SbEJ2UTNqVEtTNXJMRndMaGE3VkdmVE1WY2RqTXNDdUQ2c0hmaDBZaC1sTUNDdFZyWlgxTVRkU293OVg0cm5Xb1NabXV5bjVKWDMxQjlvZ1lUb0pwa1l6SDFR?oc=5\" target=\"_blank\">La Ignasiana tornarà el 20 de setembre amb recorreguts adaptats a tots els nivells | Manresa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nació Digital</font>\n(Published by Nació Digital)\n(Feed publication date: 2025-06-02)",
+    "relevance": 4,
+    "notify": "quiet",
+    "publisher": "Nació Digital",
+    "publisher_url": "https://naciodigital.cat",
+    "is_new": true
+  },
+  {
+    "id": "4e2fb61a502d51ed",
+    "detected_at": "2026-12-11T15:35:45+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnJIbGUtTWNURmo3T2FkemJnREVVUm01cHlNcE5UTEtXY1dKUF9KTU5NdnRSTl9tenJ0T2NkNHloN2hHWTZKdFVZSW5GalFtZ3N2N0pPd3VSUWlyTEo3U3Y1OEN6c1JOeV9URzlMb2JoVWxPUGxoWi1reE1Dc1lmRXhwdjlaMzdmbmg5VXJB0gGTAUFVX3lxTE9MdFRoc0x4bU5rSG9aUEFxR1BVSks1Z3FNcXB2b0ZwM0Zxb1NIMkctZVhVTlI0azRwajhQTFJRM2g0a2JoVXBhOTJhMnVuakozdDlDblp0djBpUmJtTkhXZ2VRSVpMVENPTzBqQVpHeWtTUUwwZnNiRFNrRm1HeGpfVmpqUkNZRUZHajRkWXktc284RQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Regió7 (Aug 2022, stale): Manresa festival figures may dance with imagery next year",
+    "summary_en": "Regió7 reported that La Víbria, La Mulassa and El Drac (festival figures) could dance next year with the processional imagery. Feed date 2022-08-31 — old, off-topic local festival news.",
+    "source_text": "La Víbria, la Mulassa i el Drac podrien ballar l’any vinent amb la imatgeria - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnJIbGUtTWNURmo3T2FkemJnREVVUm01cHlNcE5UTEtXY1dKUF9KTU5NdnRSTl9tenJ0T2NkNHloN2hHWTZKdFVZSW5GalFtZ3N2N0pPd3VSUWlyTEo3U3Y1OEN6c1JOeV9URzlMb2JoVWxPUGxoWi1reE1Dc1lmRXhwdjlaMzdmbmg5VXJB0gGTAUFVX3lxTE9MdFRoc0x4bU5rSG9aUEFxR1BVSks1Z3FNcXB2b0ZwM0Zxb1NIMkctZVhVTlI0azRwajhQTFJRM2g0a2JoVXBhOTJhMnVuakozdDlDblp0djBpUmJtTkhXZ2VRSVpMVENPTzBqQVpHeWtTUUwwZnNiRFNrRm1HeGpfVmpqUkNZRUZHajRkWXktc284RQ?oc=5\" target=\"_blank\">La Víbria, la Mulassa i el Drac podrien ballar l’any vinent amb la imatgeria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2022-08-31)",
+    "relevance": 1,
+    "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
     "is_new": true
   }
 ]
