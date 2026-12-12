@@ -1,18 +1,5 @@
 [
   {
-    "id": "b83f7988a6e96a8a",
-    "detected_at": "2026-06-20T14:37:43Z",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3hWSi1wTmRxYWVCYzJLN1NlLXBGZjlKWU9GVFZtbnBYNndiYXg5V3RNVkpkVGhsbGFWcGU1WndsYWN1OVRiTTVTLWdWNGczSE1xQ28wbWE2elVHSkNUX0g4QzQ1bVJldmYzekZ1WC1xNXQ3NWV2cjlfdWs3NENEZG9qQ0U1R3JnYlI5Ti1YbUJka3dsanFGUDFOajFmeE5zdTJJZFBHalIwNHBzd2ZQNXhGR1ZzN1YzU29BRFBJdGxZbFll0gHKAUFVX3lxTE4xWl9mNEtRTGNleG5pUVhqVEMtbk5jR3VOMDNXZ1VpdzBzZ2hvVWE5RnR1YlR1MDhOMzRINUV0cVVFS3JVQmZJQkR4dk1xTmlETFJTekpfRFZYLWphSURCUzdrQWZOUjNtNkJ4RGRjRjBOY0dleU9BR2FlZllZS3BZY2cxRXY1T2pBRG50UnJFMGdKMGItNkhXYWI3bDdZR2xXVHFGR0FGLTVXR2ZYeEV4MVpQV2FGM09VMDVaV2c4dnVOWjhIOWtzMFE?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "es",
-    "title": "Camino Ignaciano promoted at FITUR to boost interior tourism",
-    "summary_en": "The Camino Ignaciano was featured at FITUR (Spain's international tourism trade fair) as part of efforts to develop interior tourism. The promotion focused on the route's potential to attract visitors away from coastal areas.",
-    "relevance": 22,
-    "is_new": false
-  },
-  {
     "id": "147514296a782738",
     "detected_at": "2026-06-20T14:37:43Z",
     "source_name": "Google News — \"Camino Ignaciano\" (ES)",
@@ -7548,7 +7535,7 @@
     "source_text": "Última actualización: 11/12/2026\nElaboración cofinanciada con fondos Feader a través de la intervención ARA68812 “Inversiones en prevención de daños forestales” en su Importe unitario ARA68812_06 “Planificación, estudios y proyectos” del Plan Estratégico de la PAC de España 2023 – 2027.",
     "relevance": 3,
     "notify": "quiet",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "e420483d17c98571",
@@ -7565,7 +7552,7 @@
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "0829ea868d0061dd",
@@ -7582,7 +7569,7 @@
     "notify": "quiet",
     "publisher": "Catalunya Cristiana",
     "publisher_url": "https://www.catalunyacristiana.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "ce0c9a0f83ab9efb",
@@ -7599,7 +7586,7 @@
     "notify": "quiet",
     "publisher": "Nació Digital",
     "publisher_url": "https://naciodigital.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "4e2fb61a502d51ed",
@@ -7614,6 +7601,24 @@
     "source_text": "La Víbria, la Mulassa i el Drac podrien ballar l’any vinent amb la imatgeria - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnJIbGUtTWNURmo3T2FkemJnREVVUm01cHlNcE5UTEtXY1dKUF9KTU5NdnRSTl9tenJ0T2NkNHloN2hHWTZKdFVZSW5GalFtZ3N2N0pPd3VSUWlyTEo3U3Y1OEN6c1JOeV9URzlMb2JoVWxPUGxoWi1reE1Dc1lmRXhwdjlaMzdmbmg5VXJB0gGTAUFVX3lxTE9MdFRoc0x4bU5rSG9aUEFxR1BVSks1Z3FNcXB2b0ZwM0Zxb1NIMkctZVhVTlI0azRwajhQTFJRM2g0a2JoVXBhOTJhMnVuakozdDlDblp0djBpUmJtTkhXZ2VRSVpMVENPTzBqQVpHeWtTUUwwZnNiRFNrRm1HeGpfVmpqUkNZRUZHajRkWXktc284RQ?oc=5\" target=\"_blank\">La Víbria, la Mulassa i el Drac podrien ballar l’any vinent amb la imatgeria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2022-08-31)",
     "relevance": 1,
     "notify": "quiet",
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "is_new": false
+  },
+  {
+    "id": "a12182578403dc29",
+    "detected_at": "2026-12-12T15:37:40+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3hfTHBUcXRrODRiQWtfSlE3V2ZCN1M3d0paLU16ZXVsOE1QX0VaeldBbU5Qc2MxS2dEWU0zWHBYVGNpQUNCbm1uMzViZmpVWjZQa1hDa0lPeXFyWnRQYjczOVpiQ0dmWVlIb1VVY2IzVHNXekM0cGNtZjVBd3ZRcWtJSzJEVi16aGh1ZWZ6ZVZxaVFBVmpiampzTFp2NlVxcF9fd1hFSDB3aWF0dDln0gG0AUFVX3lxTE12NHhjUlhNYnlzMmU1ZFN3c29Fc1BVeE9ReWNpTEVzYW4xaHktQl8ySEZ3enRtc19zczJuYkphc0ZwSktrQmdtcVpGUGszYWxNajlVOHhVY1Y1WWdrU1VhdDZSVVo5ZEhaa0RCa2RJNXJfcWRGZVBqZHRuaXgxZ0I0RFZ6ODBpNFA5Q3VwNzRCZDYtTGFLYVd2YWFtVEs2MU5hVlZDNUFESzZIY1hKYjNnbHpkWQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Regió7 (Jun 2024): registration opens for 4th Ignasiana bike ride, Verdú to Manresa",
+    "summary_en": "Regió7 reports that registration is open for the 4th 'Ignasiana' cycling event from Verdú to Manresa. Stale resurfacing (feed publication date 2024-06-17) about a past bike event, not relevant to a spring walk.",
+    "source_text": "Els bojos per les bicicletes ja es poden inscriure a la 4a Ignasiana de Verdú a Manresa - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3hfTHBUcXRrODRiQWtfSlE3V2ZCN1M3d0paLU16ZXVsOE1QX0VaeldBbU5Qc2MxS2dEWU0zWHBYVGNpQUNCbm1uMzViZmpVWjZQa1hDa0lPeXFyWnRQYjczOVpiQ0dmWVlIb1VVY2IzVHNXekM0cGNtZjVBd3ZRcWtJSzJEVi16aGh1ZWZ6ZVZxaVFBVmpiampzTFp2NlVxcF9fd1hFSDB3aWF0dDln0gG0AUFVX3lxTE12NHhjUlhNYnlzMmU1ZFN3c29Fc1BVeE9ReWNpTEVzYW4xaHktQl8ySEZ3enRtc19zczJuYkphc0ZwSktrQmdtcVpGUGszYWxNajlVOHhVY1Y1WWdrU1VhdDZSVVo5ZEhaa0RCa2RJNXJfcWRGZVBqZHRuaXgxZ0I0RFZ6ODBpNFA5Q3VwNzRCZDYtTGFLYVd2YWFtVEs2MU5hVlZDNUFESzZIY1hKYjNnbHpkWQ?oc=5\" target=\"_blank\">Els bojos per les bicicletes ja es poden inscriure a la 4a Ignasiana de Verdú a Manresa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2024-06-17)",
+    "relevance": 7,
+    "notify": "quiet",
+    "stage_end": "Manresa",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
     "is_new": true
