@@ -1,31 +1,5 @@
 [
   {
-    "id": "147514296a782738",
-    "detected_at": "2026-06-20T14:37:43Z",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOTI0NXJ6aXlNZkNCZ2pqWHgwSmRGLVVHVy1Bb181cnBZbXNEdXJRMEJ3eUhNLVRvRk0zQmxtaHNGMDY1TXM3S29EV3JvVTBXOTJTVmR5SVBPMUV2Q0NwNXloS19jZThwUC1rLXhoRDUybm9wWWpTTkl5WHF6U1ZNbXMyeUNrdWl5STRCVHdvWkdsVVdiOWhlSU5ibC1RZDB6eEZoRlJOMkItRGxyREFTclpfNG13aU9JSEJKYTM1dTVVcndab2phUkFCMFBFcHVES3Y2OUYzNzbSAdgBQVVfeXFMUDkyNDVyeml5TWZDQmdqalh4MEpkRi1VR1ctQW9fNXJwWW1zRHVyUTBCd3lITS1Ub0ZNM0JsbWhzRjA2NU1zN0tvRFdyb1UwVzkyU1ZkeUlQTzFFdkNDcDV5aEtfY2U4cFAtay14aEQ1Mm5vcFlqU05JeVhxelNWTW1zMnlDa3VpeUk0QlR3b1pHbFVXYjloZUlOYmwtUWQwenhGaEZSTjJCLURsckRBU3JaXzRtd2lPSUhCSmEzNXU1VXJ3Wm9qYVJBQjBQRXB1REt2NjlGMzc2?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "es",
-    "title": "Lleida joins European university network EUniverCities",
-    "summary_en": "The city of Lleida joined the European university network EUniverCities. This article concerns Lleida's higher education strategy and is unrelated to the Camino Ignaciano pilgrimage route.",
-    "relevance": 2,
-    "is_new": false
-  },
-  {
-    "id": "2861f0e1f922bfb9",
-    "detected_at": "2026-06-22T14:38:12Z",
-    "source_name": "Marly Camino — Ignatian Camino",
-    "url": "https://marlycamino.com/camino/ignatian-camino/",
-    "region": "whole",
-    "tier": "tour",
-    "lang": "en",
-    "title": "Marly Camino adds guided Ignatian Camino departure: Sep 16-28, 2027",
-    "summary_en": "Tour operator Marly Camino has added a new guided Ignatian Camino departure dated September 16–28, 2027. This is an autumn guided package and does not directly affect spring solo planning, but confirms ongoing guided offerings on the route.",
-    "relevance": 12,
-    "is_new": false
-  },
-  {
     "id": "6176f39cc03e1c70",
     "detected_at": "2026-06-22T14:38:12Z",
     "source_name": "Google News — \"Ignatian Camino\" (EN)",
@@ -7621,6 +7595,40 @@
     "stage_end": "Manresa",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
+    "is_new": false
+  },
+  {
+    "id": "9ebad50c50a1ab1a",
+    "detected_at": "2026-12-13T15:35:22+00:00",
+    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbktUb1A4dG54YnNBT2hYbDZwRk5Sal9YNDJsb0tzdnRiUi1rNEp4aUNhTTRqeUYwSWNIQTA0anExMTFzSEwwUjI2NEg0a0NoS0lWaVl1WUhQNGl0bVNoTWJvcTRub3ZzZjhidFRkQjlVblV0ZHhDYVI3WmNkZ2pja0RzN29xNl9rSVY0aVZ5c09HcU5JQ1E?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "es",
+    "title": "Old Peru youth Camino Ignaciano 2025 piece resurfaced (Jesuitas CPAL)",
+    "summary_en": "Jesuitas CPAL reports on the 2025 Camino Ignaciano of ESEJOVEN, Province of Peru. Stale resurfacing: the feed date is 2025-04-04, and it appears to concern a Peruvian youth programme rather than the Loyola–Manresa route.",
+    "source_text": "Camino Ignaciano 2025 de ESEJOVEN de la Provincia del Perú - Jesuitas CPAL\n<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNbktUb1A4dG54YnNBT2hYbDZwRk5Sal9YNDJsb0tzdnRiUi1rNEp4aUNhTTRqeUYwSWNIQTA0anExMTFzSEwwUjI2NEg0a0NoS0lWaVl1WUhQNGl0bVNoTWJvcTRub3ZzZjhidFRkQjlVblV0ZHhDYVI3WmNkZ2pja0RzN29xNl9rSVY0aVZ5c09HcU5JQ1E?oc=5\" target=\"_blank\">Camino Ignaciano 2025 de ESEJOVEN de la Provincia del Perú</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesuitas CPAL</font>\n(Published by Jesuitas CPAL)\n(Feed publication date: 2025-04-04)",
+    "relevance": 7,
+    "notify": "quiet",
+    "publisher": "Jesuitas CPAL",
+    "publisher_url": "https://jesuitas.lat",
+    "is_new": true
+  },
+  {
+    "id": "7ef47487076a4777",
+    "detected_at": "2026-12-13T15:35:22+00:00",
+    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9US2l0UG1admlXaWlvLXdGYlFFdmFlTkQ1M1liVXgzWGlxYzJ6NGVBX1NfM0F3ZFFYOGlESUlwX0hVeFcwSmQ3aVBMYkVJYUhzVTF0NUdqcHlsbHlH?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "es",
+    "title": "Old 2022 documentary piece on the Camino Ignaciano resurfaced (Cine con Ñ)",
+    "summary_en": "Cine con Ñ covers a documentary, 'El Camino Ignaciano', about following Ignatius of Loyola's journey. Stale resurfacing: the feed date is 2022-07-17; no planning information.",
+    "source_text": "EL CAMINO IGNACIANO: el documental para vivir el viaje de Ignacio de Loiola - Cine con Ñ\n<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9US2l0UG1admlXaWlvLXdGYlFFdmFlTkQ1M1liVXgzWGlxYzJ6NGVBX1NfM0F3ZFFYOGlESUlwX0hVeFcwSmQ3aVBMYkVJYUhzVTF0NUdqcHlsbHlH?oc=5\" target=\"_blank\">EL CAMINO IGNACIANO: el documental para vivir el viaje de Ignacio de Loiola</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cine con Ñ</font>\n(Published by Cine con Ñ)\n(Feed publication date: 2022-07-17)",
+    "relevance": 7,
+    "notify": "quiet",
+    "publisher": "Cine con Ñ",
+    "publisher_url": "https://cineconn.es",
     "is_new": true
   }
 ]

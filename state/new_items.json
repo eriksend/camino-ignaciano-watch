@@ -1,14 +1,26 @@
 [
   {
-    "source_name": "Google News — \"Camí Ignasià\" (CA)",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3hfTHBUcXRrODRiQWtfSlE3V2ZCN1M3d0paLU16ZXVsOE1QX0VaeldBbU5Qc2MxS2dEWU0zWHBYVGNpQUNCbm1uMzViZmpVWjZQa1hDa0lPeXFyWnRQYjczOVpiQ0dmWVlIb1VVY2IzVHNXekM0cGNtZjVBd3ZRcWtJSzJEVi16aGh1ZWZ6ZVZxaVFBVmpiampzTFp2NlVxcF9fd1hFSDB3aWF0dDln0gG0AUFVX3lxTE12NHhjUlhNYnlzMmU1ZFN3c29Fc1BVeE9ReWNpTEVzYW4xaHktQl8ySEZ3enRtc19zczJuYkphc0ZwSktrQmdtcVpGUGszYWxNajlVOHhVY1Y1WWdrU1VhdDZSVVo5ZEhaa0RCa2RJNXJfcWRGZVBqZHRuaXgxZ0I0RFZ6ODBpNFA5Q3VwNzRCZDYtTGFLYVd2YWFtVEs2MU5hVlZDNUFESzZIY1hKYjNnbHpkWQ?oc=5",
-    "region": "catalonia",
+    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbktUb1A4dG54YnNBT2hYbDZwRk5Sal9YNDJsb0tzdnRiUi1rNEp4aUNhTTRqeUYwSWNIQTA0anExMTFzSEwwUjI2NEg0a0NoS0lWaVl1WUhQNGl0bVNoTWJvcTRub3ZzZjhidFRkQjlVblV0ZHhDYVI3WmNkZ2pja0RzN29xNl9rSVY0aVZ5c09HcU5JQ1E?oc=5",
+    "region": "whole",
     "tier": "social",
-    "lang": "ca",
+    "lang": "es",
     "weight": 0.9,
     "notify": "quiet",
-    "publisher": "Regió7",
-    "publisher_url": "https://www.regio7.cat",
-    "text": "Els bojos per les bicicletes ja es poden inscriure a la 4a Ignasiana de Verdú a Manresa - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3hfTHBUcXRrODRiQWtfSlE3V2ZCN1M3d0paLU16ZXVsOE1QX0VaeldBbU5Qc2MxS2dEWU0zWHBYVGNpQUNCbm1uMzViZmpVWjZQa1hDa0lPeXFyWnRQYjczOVpiQ0dmWVlIb1VVY2IzVHNXekM0cGNtZjVBd3ZRcWtJSzJEVi16aGh1ZWZ6ZVZxaVFBVmpiampzTFp2NlVxcF9fd1hFSDB3aWF0dDln0gG0AUFVX3lxTE12NHhjUlhNYnlzMmU1ZFN3c29Fc1BVeE9ReWNpTEVzYW4xaHktQl8ySEZ3enRtc19zczJuYkphc0ZwSktrQmdtcVpGUGszYWxNajlVOHhVY1Y1WWdrU1VhdDZSVVo5ZEhaa0RCa2RJNXJfcWRGZVBqZHRuaXgxZ0I0RFZ6ODBpNFA5Q3VwNzRCZDYtTGFLYVd2YWFtVEs2MU5hVlZDNUFESzZIY1hKYjNnbHpkWQ?oc=5\" target=\"_blank\">Els bojos per les bicicletes ja es poden inscriure a la 4a Ignasiana de Verdú a Manresa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2024-06-17)"
+    "publisher": "Jesuitas CPAL",
+    "publisher_url": "https://jesuitas.lat",
+    "text": "Camino Ignaciano 2025 de ESEJOVEN de la Provincia del Perú - Jesuitas CPAL\n<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNbktUb1A4dG54YnNBT2hYbDZwRk5Sal9YNDJsb0tzdnRiUi1rNEp4aUNhTTRqeUYwSWNIQTA0anExMTFzSEwwUjI2NEg0a0NoS0lWaVl1WUhQNGl0bVNoTWJvcTRub3ZzZjhidFRkQjlVblV0ZHhDYVI3WmNkZ2pja0RzN29xNl9rSVY0aVZ5c09HcU5JQ1E?oc=5\" target=\"_blank\">Camino Ignaciano 2025 de ESEJOVEN de la Provincia del Perú</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesuitas CPAL</font>\n(Published by Jesuitas CPAL)\n(Feed publication date: 2025-04-04)"
+  },
+  {
+    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9US2l0UG1admlXaWlvLXdGYlFFdmFlTkQ1M1liVXgzWGlxYzJ6NGVBX1NfM0F3ZFFYOGlESUlwX0hVeFcwSmQ3aVBMYkVJYUhzVTF0NUdqcHlsbHlH?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "es",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "Cine con Ñ",
+    "publisher_url": "https://cineconn.es",
+    "text": "EL CAMINO IGNACIANO: el documental para vivir el viaje de Ignacio de Loiola - Cine con Ñ\n<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9US2l0UG1admlXaWlvLXdGYlFFdmFlTkQ1M1liVXgzWGlxYzJ6NGVBX1NfM0F3ZFFYOGlESUlwX0hVeFcwSmQ3aVBMYkVJYUhzVTF0NUdqcHlsbHlH?oc=5\" target=\"_blank\">EL CAMINO IGNACIANO: el documental para vivir el viaje de Ignacio de Loiola</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cine con Ñ</font>\n(Published by Cine con Ñ)\n(Feed publication date: 2022-07-17)"
   }
 ]
