@@ -1,26 +1,48 @@
 [
   {
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbktUb1A4dG54YnNBT2hYbDZwRk5Sal9YNDJsb0tzdnRiUi1rNEp4aUNhTTRqeUYwSWNIQTA0anExMTFzSEwwUjI2NEg0a0NoS0lWaVl1WUhQNGl0bVNoTWJvcTRub3ZzZjhidFRkQjlVblV0ZHhDYVI3WmNkZ2pja0RzN29xNl9rSVY0aVZ5c09HcU5JQ1E?oc=5",
-    "region": "whole",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTFubmpCZDFBX2lySXA4cERmN2lvRmZiaTRFVWRRa01iNjNDRVI2b1ZaSU53RzlGY3B6akFxRHhpRlZvUFNmNlRNT0p3SFZCSkxqY2laclZBc2dfcmRXak00N3cya0FjYnNvN29EQzRXN2RRWGxyZ2YwWkZKcXN6RmVsQmRXWndtdHA1OGhsN2U0blBV0gGaAUFVX3lxTE1aUUFROTFVeHRmdW5QeUV0T2Q5QzBYV1RyNUIzXzBWOWNjLTA5TzFGX3N0RmlkRFdmM3g5aVBYS245SVdLeFZvVGVQVF9sQ1pzUElPZGdKN2pJWXYwRXl5Y3I2M2ZmNWNFVEl2Q3ZyRnp6TFpQcFBzVURNdE1yMC1SLUEtRkhTRFlHcFNrdjFuVXdkcnVrQXVfLUE?oc=5",
+    "region": "catalonia",
     "tier": "social",
-    "lang": "es",
+    "lang": "ca",
     "weight": 0.9,
     "notify": "quiet",
-    "publisher": "Jesuitas CPAL",
-    "publisher_url": "https://jesuitas.lat",
-    "text": "Camino Ignaciano 2025 de ESEJOVEN de la Provincia del Perú - Jesuitas CPAL\n<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNbktUb1A4dG54YnNBT2hYbDZwRk5Sal9YNDJsb0tzdnRiUi1rNEp4aUNhTTRqeUYwSWNIQTA0anExMTFzSEwwUjI2NEg0a0NoS0lWaVl1WUhQNGl0bVNoTWJvcTRub3ZzZjhidFRkQjlVblV0ZHhDYVI3WmNkZ2pja0RzN29xNl9rSVY0aVZ5c09HcU5JQ1E?oc=5\" target=\"_blank\">Camino Ignaciano 2025 de ESEJOVEN de la Provincia del Perú</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jesuitas CPAL</font>\n(Published by Jesuitas CPAL)\n(Feed publication date: 2025-04-04)"
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "text": "El Camí Ignasià té una mitjana anual, encara molt minsa, de 300 pelegrins - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTFubmpCZDFBX2lySXA4cERmN2lvRmZiaTRFVWRRa01iNjNDRVI2b1ZaSU53RzlGY3B6akFxRHhpRlZvUFNmNlRNT0p3SFZCSkxqY2laclZBc2dfcmRXak00N3cya0FjYnNvN29EQzRXN2RRWGxyZ2YwWkZKcXN6RmVsQmRXWndtdHA1OGhsN2U0blBV0gGaAUFVX3lxTE1aUUFROTFVeHRmdW5QeUV0T2Q5QzBYV1RyNUIzXzBWOWNjLTA5TzFGX3N0RmlkRFdmM3g5aVBYS245SVdLeFZvVGVQVF9sQ1pzUElPZGdKN2pJWXYwRXl5Y3I2M2ZmNWNFVEl2Q3ZyRnp6TFpQcFBzVURNdE1yMC1SLUEtRkhTRFlHcFNrdjFuVXdkcnVrQXVfLUE?oc=5\" target=\"_blank\">El Camí Ignasià té una mitjana anual, encara molt minsa, de 300 pelegrins</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2026-02-08)"
   },
   {
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9US2l0UG1admlXaWlvLXdGYlFFdmFlTkQ1M1liVXgzWGlxYzJ6NGVBX1NfM0F3ZFFYOGlESUlwX0hVeFcwSmQ3aVBMYkVJYUhzVTF0NUdqcHlsbHlH?oc=5",
-    "region": "whole",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVkyTEF2WTlFWUJqV3diSnJ3UUJqcVoxTVNpcmYyZnROcEtHZnROcThELURzUmtRSkJObjVMb2ZQWmJuTTkyd3NTWTVrdTdLWDd1WHV1WHhjdU0yVGtVc2ZNeVk1ODQ0NXR1Mm5qT3hpaEdCcXRPTVRhR0xYTHpIaVdKSGw2bmpDa25XUkd5TnrSAZYBQVVfeXFMTzhxLWxpbVdNYjllRG80SGdnVHdiMThobl82TklNaV9OVXJsU1diTk5reDFObWlmX1hIYWZtSi1WZkJadjZVUFBCNGdJTFVqZHlEcTBiV3phQjdGRk9RcEpORHkzMlN6TVBCNFNhcTNmYXVpdi0tcGdXTWJid29LZHNBMTlxSldvTDQwRE1ncnZBWjBvVW9n?oc=5",
+    "region": "catalonia",
     "tier": "social",
-    "lang": "es",
+    "lang": "ca",
     "weight": 0.9,
     "notify": "quiet",
-    "publisher": "Cine con Ñ",
-    "publisher_url": "https://cineconn.es",
-    "text": "EL CAMINO IGNACIANO: el documental para vivir el viaje de Ignacio de Loiola - Cine con Ñ\n<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9US2l0UG1admlXaWlvLXdGYlFFdmFlTkQ1M1liVXgzWGlxYzJ6NGVBX1NfM0F3ZFFYOGlESUlwX0hVeFcwSmQ3aVBMYkVJYUhzVTF0NUdqcHlsbHlH?oc=5\" target=\"_blank\">EL CAMINO IGNACIANO: el documental para vivir el viaje de Ignacio de Loiola</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cine con Ñ</font>\n(Published by Cine con Ñ)\n(Feed publication date: 2022-07-17)"
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat",
+    "text": "El proper dia 20 finalitza el termini per inscriure’s a la Ignasiana BTT - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVkyTEF2WTlFWUJqV3diSnJ3UUJqcVoxTVNpcmYyZnROcEtHZnROcThELURzUmtRSkJObjVMb2ZQWmJuTTkyd3NTWTVrdTdLWDd1WHV1WHhjdU0yVGtVc2ZNeVk1ODQ0NXR1Mm5qT3hpaEdCcXRPTVRhR0xYTHpIaVdKSGw2bmpDa25XUkd5TnrSAZYBQVVfeXFMTzhxLWxpbVdNYjllRG80SGdnVHdiMThobl82TklNaV9OVXJsU1diTk5reDFObWlmX1hIYWZtSi1WZkJadjZVUFBCNGdJTFVqZHlEcTBiV3phQjdGRk9RcEpORHkzMlN6TVBCNFNhcTNmYXVpdi0tcGdXTWJid29LZHNBMTlxSldvTDQwRE1ncnZBWjBvVW9n?oc=5\" target=\"_blank\">El proper dia 20 finalitza el termini per inscriure’s a la Ignasiana BTT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2021-09-07)"
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2Y0bExuWWZsZGhYcFZSM1poYjZTbUtRakdtSnUyaVJIcFlTV1p2Z3lwMElndjV3aVN1N2VLOUpMOURSMldEQjNlaXpOWlFRQTdoRkpqdHVHTkxxSEhtY2ZieExfdmQ2VTZOVHE4U3dwT0NENEJuWWxtdXBFWEVrWDRYV0pudmM4Rnc?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "AnoiaDiari",
+    "publisher_url": "https://www.anoiadiari.cat",
+    "text": "Sant Ignasi tornarà a passar per Igualada el 2022 - AnoiaDiari\n<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2Y0bExuWWZsZGhYcFZSM1poYjZTbUtRakdtSnUyaVJIcFlTV1p2Z3lwMElndjV3aVN1N2VLOUpMOURSMldEQjNlaXpOWlFRQTdoRkpqdHVHTkxxSEhtY2ZieExfdmQ2VTZOVHE4U3dwT0NENEJuWWxtdXBFWEVrWDRYV0pudmM4Rnc?oc=5\" target=\"_blank\">Sant Ignasi tornarà a passar per Igualada el 2022</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AnoiaDiari</font>\n(Published by AnoiaDiari)\n(Feed publication date: 2019-04-21)"
+  },
+  {
+    "source_name": "Cova de Sant Ignasi — Visiting hours / activities",
+    "url": "https://www.covamanresa.cat/en/sanctuary-activities",
+    "region": "catalonia",
+    "tier": "official",
+    "lang": "en",
+    "weight": 0.9,
+    "notify": "quiet",
+    "text": "On the afternoons of 27 December 2026 and 1, 3 and 6 January 2027, the Sanctuary will be closed.\nChristmas Charity Concert"
   }
 ]
