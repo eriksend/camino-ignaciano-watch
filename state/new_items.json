@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "source_name": "Jesuit Sources — official guide editions",
+    "url": "https://jesuitsources.bc.edu/?s=camino+ignaciano",
+    "region": "whole",
+    "tier": "guide",
+    "lang": "en",
+    "weight": 1.0,
+    "notify": "quiet",
+    "text": "Featured Products\nMost Popular"
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR28zZnpDT1Q5WFBkV3BoVDUyd1RpbTYtejZXdlotNFlRRDZSdzRVbklLcGtreHZTR3VnR2tvUEhUMEIydWRTQnBWOXl0MWdUVzVTVHQyekQ2ZmRITmwyMWRvR242azZLSWdRbS1KMWc1d2hNNG12bkpmc0RvMWQweGlCY2V4WUZZUHBfdU5XUjNybGZoRnJtc0dBVVBoRXp5MkRDWU9rSk5Kam9wNVNYZnNYbnR2c1lHelF3bUU3ZnNUV2h2YTR1VVVqUl9BTU16dGtNUi1hNXZneThiMWhMNjdYUQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "El Punt Avui",
+    "publisher_url": "https://www.elpuntavui.cat",
+    "text": "El govern commemora a Roma els 500 anys de la conversió de Sant Ignasi de Loiola | Redacció | Roma | Política - El Punt Avui\n<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR28zZnpDT1Q5WFBkV3BoVDUyd1RpbTYtejZXdlotNFlRRDZSdzRVbklLcGtreHZTR3VnR2tvUEhUMEIydWRTQnBWOXl0MWdUVzVTVHQyekQ2ZmRITmwyMWRvR242azZLSWdRbS1KMWc1d2hNNG12bkpmc0RvMWQweGlCY2V4WUZZUHBfdU5XUjNybGZoRnJtc0dBVVBoRXp5MkRDWU9rSk5Kam9wNVNYZnNYbnR2c1lHelF3bUU3ZnNUV2h2YTR1VVVqUl9BTU16dGtNUi1hNXZneThiMWhMNjdYUQ?oc=5\" target=\"_blank\">El govern commemora a Roma els 500 anys de la conversió de Sant Ignasi de Loiola | Redacció | Roma | Política</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">El Punt Avui</font>\n(Published by El Punt Avui)\n(Feed publication date: 2022-06-14)"
+  },
+  {
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1duQkxXM3ZkaEVNVGRnMTE2Z1VySzZUQTNQdk55TTdfU0p2SFpPTEhXcHRWd01meVpsS3BEcVVIWjZUazhQM0J4NUZybEdiYUpxRjhSc0hWQUdvbS1KYnZKZFF4c2hkZHA2Yk1GN0owMldKWGI3Y0tRZ3BqRlloYXFpVm9iQQ?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "weight": 0.9,
+    "notify": "quiet",
+    "publisher": "Catalunya Religió",
+    "publisher_url": "https://www.catalunyareligio.cat",
+    "text": "El documental 'El Camino Ignaciano' llega a los cines - Catalunya Religió\n<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1duQkxXM3ZkaEVNVGRnMTE2Z1VySzZUQTNQdk55TTdfU0p2SFpPTEhXcHRWd01meVpsS3BEcVVIWjZUazhQM0J4NUZybEdiYUpxRjhSc0hWQUdvbS1KYnZKZFF4c2hkZHA2Yk1GN0owMldKWGI3Y0tRZ3BqRlloYXFpVm9iQQ?oc=5\" target=\"_blank\">El documental 'El Camino Ignaciano' llega a los cines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Religió</font>\n(Published by Catalunya Religió)\n(Feed publication date: 2022-07-13)"
+  }
+]
