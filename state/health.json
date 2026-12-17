@@ -1,19 +1,20 @@
 {
   "alerts": 0,
   "alfa_ok": true,
-  "alfa_run_at": "2026-12-16T15:35:29+00:00",
+  "alfa_run_at": "2026-12-17T15:35:17+00:00",
   "baselined": 0,
-  "changed_quiet": 20,
+  "changed_quiet": 19,
   "deferred": [],
   "deferred_items": 0,
   "failed": [
-    "Coge tu mochila — Camino Ignaciano"
+    "Coge tu mochila — Camino Ignaciano",
+    "Google News — \"Camí Ignasià\" (CA)"
   ],
   "fwi_ok": true,
-  "fwi_run_at": "2026-12-16T15:35:26+00:00",
-  "new_items": 3,
+  "fwi_run_at": "2026-12-17T15:35:14+00:00",
+  "new_items": 0,
   "rebaselined": 5,
-  "run_at": "2026-12-16T15:35:20+00:00",
+  "run_at": "2026-12-17T15:35:07+00:00",
   "skipped": 0,
   "sources_total": 50
 }
