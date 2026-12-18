@@ -1,44 +1,5 @@
 [
   {
-    "id": "8a779e0256eebf9b",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Camino Ignaciano — Home (EN)",
-    "url": "https://caminoignaciano.org/en/",
-    "region": "whole",
-    "tier": "official",
-    "lang": "en",
-    "title": "Ignatian Way Official English Site — 2029 Jubilee and Complete Stage List",
-    "summary_en": "The English-language official Camino Ignaciano website promotes the 2029 Jubilee and presents all 29 stages from Loyola to Manresa, with an additional Italy extension totaling over 900 km. It lists recent news including a 2025 Progress Report.",
-    "relevance": 35,
-    "is_new": false
-  },
-  {
-    "id": "e594be01bcbea0d2",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Camino Ignaciano — Alojamiento (accommodation list)",
-    "url": "https://caminoignaciano.org/alojamiento/",
-    "region": "whole",
-    "tier": "official",
-    "lang": "es",
-    "title": "Official Accommodation List — Full Route from Agoncillo to Zaragoza",
-    "summary_en": "The official Camino Ignaciano website provides a comprehensive alphabetical accommodation list covering the entire route, with phone numbers, addresses, and pilgrim discount notes. Entries include pilgrim hostels, pensiones, rural houses, and municipal shelters; several hostels note pilgrim-credential discounts or free beds.",
-    "relevance": 100,
-    "is_new": false
-  },
-  {
-    "id": "85d2d486abf00cf2",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Camino Ignaciano — Aspectos prácticos",
-    "url": "https://caminoignaciano.org/en/practicalities/",
-    "region": "whole",
-    "tier": "official",
-    "lang": "en",
-    "title": "Camino Ignaciano Practicalities — Costs, Best Seasons, and Equipment Guide",
-    "summary_en": "The official guide recommends spring and fall as the best seasons and warns of summer heat up to 40°C in Zaragoza and winter snow between Loyola and Logroño. Daily costs run €45–65, with pilgrim-refuge beds at €15–20, hostel rooms at €30–50, and food budgeted at €20–30 per day.",
-    "relevance": 66,
-    "is_new": false
-  },
-  {
     "id": "87730cb5ce3c6bc6",
     "detected_at": "2026-06-26T14:42:30Z",
     "source_name": "Camino Ignaciano — Credenciales / certificados",
@@ -7619,7 +7580,7 @@
     "source_text": "Featured Products\nMost Popular",
     "relevance": 0,
     "notify": "quiet",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f22bc72eeda404b8",
@@ -7636,7 +7597,7 @@
     "notify": "quiet",
     "publisher": "El Punt Avui",
     "publisher_url": "https://www.elpuntavui.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "2242022f5322658e",
@@ -7650,6 +7611,57 @@
     "summary_en": "Catalunya Religió reports that the documentary 'El Camino Ignaciano' is arriving in cinemas. Stale resurfacing (feed date 2022-07-13); no practical route information.",
     "source_text": "El documental 'El Camino Ignaciano' llega a los cines - Catalunya Religió\n<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1duQkxXM3ZkaEVNVGRnMTE2Z1VySzZUQTNQdk55TTdfU0p2SFpPTEhXcHRWd01meVpsS3BEcVVIWjZUazhQM0J4NUZybEdiYUpxRjhSc0hWQUdvbS1KYnZKZFF4c2hkZHA2Yk1GN0owMldKWGI3Y0tRZ3BqRlloYXFpVm9iQQ?oc=5\" target=\"_blank\">El documental 'El Camino Ignaciano' llega a los cines</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Religió</font>\n(Published by Catalunya Religió)\n(Feed publication date: 2022-07-13)",
     "relevance": 4,
+    "notify": "quiet",
+    "publisher": "Catalunya Religió",
+    "publisher_url": "https://www.catalunyareligio.cat",
+    "is_new": false
+  },
+  {
+    "id": "54670e4a22ec1227",
+    "detected_at": "2026-12-18T15:35:24+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1d5U3dtX25nd1pDVWRvdDJWeFhsNVRnUHdXWVZrV1c2dGRwWS1PTmpOVGpuM1FzQTdHNWRlaTZBLWNXVnNTOHJickl3TzF4NS1QU1ZNbFRCLWpFQXFWTWppbmNQc1FYWkNEY2hETkdVM2trRXhRZ1NlWFBOZkpZQ2QtWWgxVVJSNFhSS0VoWi0tSEpqRzRDbUkybGtvZUlJS3p6MkNPX1Y?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Old Revista CUINA notice of Camí Ignasià gastronomy days, 11–12 March (2023)",
+    "summary_en": "Revista CUINA listing for the 'Jornades Gastronòmiques del Camí Ignasià' on 11 and 12 March. Feed date is 2023-02-27, so this is a stale resurfacing of a past event, not news.",
+    "source_text": "11 i 12 de març - Jornades Gastronòmiques del Camí Ignasià - Revista CUINA\n<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1d5U3dtX25nd1pDVWRvdDJWeFhsNVRnUHdXWVZrV1c2dGRwWS1PTmpOVGpuM1FzQTdHNWRlaTZBLWNXVnNTOHJickl3TzF4NS1QU1ZNbFRCLWpFQXFWTWppbmNQc1FYWkNEY2hETkdVM2trRXhRZ1NlWFBOZkpZQ2QtWWgxVVJSNFhSS0VoWi0tSEpqRzRDbUkybGtvZUlJS3p6MkNPX1Y?oc=5\" target=\"_blank\">11 i 12 de març - Jornades Gastronòmiques del Camí Ignasià</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Revista CUINA</font>\n(Published by Revista CUINA)\n(Feed publication date: 2023-02-27)",
+    "relevance": 4,
+    "notify": "quiet",
+    "publisher": "Revista CUINA",
+    "publisher_url": "https://www.cuina.cat",
+    "is_new": true
+  },
+  {
+    "id": "0284c9b7af044c66",
+    "detected_at": "2026-12-18T15:35:24+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV205UEJfMlNGbmFrUFVwQlQ1eGNOd1FFY20zaHJPLUhsZjZQZk83ZnEtakFlLTRBUUFxd0R0TVF3RkU1NWpQMlIwV1pOT1VIWDFxMnRQc2NMS05hN05mc0ZpXzFobHd3ZFFqdTR6dmNRc2xtNlBpMTNqOU5vdlRjd194ekM0WC1iQ3pV?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Old Catalunya Religió piece: 60 municipalities join to promote the Camino (Jan 2025)",
+    "summary_en": "Catalunya Religió reported that 60 municipalities from Loyola to Manresa are joining to promote the Camino Ignaciano. Feed date is 2025-01-11; this is an old article resurfaced, with no route or logistics detail in the item.",
+    "source_text": "De Loyola a Manresa: 60 municipios se unen para poner en valor el Camino Ignaciano - Catalunya Religió\n<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV205UEJfMlNGbmFrUFVwQlQ1eGNOd1FFY20zaHJPLUhsZjZQZk83ZnEtakFlLTRBUUFxd0R0TVF3RkU1NWpQMlIwV1pOT1VIWDFxMnRQc2NMS05hN05mc0ZpXzFobHd3ZFFqdTR6dmNRc2xtNlBpMTNqOU5vdlRjd194ekM0WC1iQ3pV?oc=5\" target=\"_blank\">De Loyola a Manresa: 60 municipios se unen para poner en valor el Camino Ignaciano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Religió</font>\n(Published by Catalunya Religió)\n(Feed publication date: 2025-01-11)",
+    "relevance": 7,
+    "notify": "quiet",
+    "publisher": "Catalunya Religió",
+    "publisher_url": "https://www.catalunyareligio.cat",
+    "is_new": true
+  },
+  {
+    "id": "086aad45c4bceda2",
+    "detected_at": "2026-12-18T15:35:24+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHRlS3RmbUJKRDlsZEZac0g3S3drQTB5R0NuZ3V2WVdCd0YzTzdpZjBqZkxKdmZUZFpNay04MDhnU1MxQzAxTlhCd2JDNl9jWUJyUHNvRzNjb1VNSXRXMmNZSFVNRlJ1TldnZWlHMHRld3MzMHJ5TXFiZ0NNNVZIODBETXYteUplb3c?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Old Catalunya Religió piece on Sant Ignasi at Santa Maria del Mar (2016)",
+    "summary_en": "Catalunya Religió article 'Sant Ignasi es posa entre la gent a Santa Maria del Mar' (Saint Ignatius among the people at Santa Maria del Mar). Feed date is 2016-08-01; a stale resurfacing unrelated to walk planning.",
+    "source_text": "Sant Ignasi es posa entre la gent a Santa Maria del Mar - Catalunya Religió\n<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHRlS3RmbUJKRDlsZEZac0g3S3drQTB5R0NuZ3V2WVdCd0YzTzdpZjBqZkxKdmZUZFpNay04MDhnU1MxQzAxTlhCd2JDNl9jWUJyUHNvRzNjb1VNSXRXMmNZSFVNRlJ1TldnZWlHMHRld3MzMHJ5TXFiZ0NNNVZIODBETXYteUplb3c?oc=5\" target=\"_blank\">Sant Ignasi es posa entre la gent a Santa Maria del Mar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Religió</font>\n(Published by Catalunya Religió)\n(Feed publication date: 2016-08-01)",
+    "relevance": 2,
     "notify": "quiet",
     "publisher": "Catalunya Religió",
     "publisher_url": "https://www.catalunyareligio.cat",
