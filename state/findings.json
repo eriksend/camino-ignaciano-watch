@@ -1,31 +1,5 @@
 [
   {
-    "id": "87730cb5ce3c6bc6",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Camino Ignaciano — Credenciales / certificados",
-    "url": "https://caminoignaciano.org/en/tips-for-pilgrims/",
-    "region": "whole",
-    "tier": "official",
-    "lang": "en",
-    "title": "Pilgrim Credential Required; Monegros Desert Stretch Has Very Limited Accommodation",
-    "summary_en": "Pilgrims must obtain a credential from an official organization before departure to access pilgrim hostels. The stretch between Zaragoza and Fraga through the Monegros desert has almost no accommodation and is the most remote and demanding section of the entire camino.",
-    "relevance": 66,
-    "is_new": false
-  },
-  {
-    "id": "0b0503ff15b73f06",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Jesuit Sources — official guide editions",
-    "url": "https://jesuitsources.bc.edu/?s=camino+ignaciano",
-    "region": "whole",
-    "tier": "guide",
-    "lang": "en",
-    "title": "New Updated Edition of Official Camino Ignaciano Guide Available at Jesuit Sources",
-    "summary_en": "Jesuit Sources bookstore lists a new updated edition of the Official Guide to the Camino Ignaciano for $24.95. A 'Journey with Ignatius Pilgrim Pack' is also available at $116.85.",
-    "relevance": 70,
-    "is_new": false
-  },
-  {
     "id": "eb503b5bd47d7a13",
     "detected_at": "2026-06-26T14:42:30Z",
     "source_name": "Chris Lowney — books / Ignatian Way",
@@ -7631,7 +7605,7 @@
     "notify": "quiet",
     "publisher": "Revista CUINA",
     "publisher_url": "https://www.cuina.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "0284c9b7af044c66",
@@ -7648,7 +7622,7 @@
     "notify": "quiet",
     "publisher": "Catalunya Religió",
     "publisher_url": "https://www.catalunyareligio.cat",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "086aad45c4bceda2",
@@ -7665,6 +7639,38 @@
     "notify": "quiet",
     "publisher": "Catalunya Religió",
     "publisher_url": "https://www.catalunyareligio.cat",
+    "is_new": false
+  },
+  {
+    "id": "d633067ca0460cf8",
+    "detected_at": "2026-12-19T15:35:29+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre: €40M deal to modernise Canal de Pinyana for 1,300 Lleida and Alcarràs irrigators",
+    "summary_en": "Segre reports an agreement to start modernising the Canal de Pinyana, benefiting 1,300 irrigators in Lleida and Alcarràs, with a total budget of 40 million euros. Irrigation infrastructure news; it says nothing about harvest timing or route conditions.",
+    "source_text": "Acuerdo para poner en marcha la modernización del Canal de Pinyana, que beneficiará a 1.300 regantes de Lleida y Alcarràs\nSegre\nLa actuación cuenta con un presupuesto total de 40 millones de euros",
+    "relevance": 7,
+    "notify": "quiet",
     "is_new": true
+  },
+  {
+    "id": "951404973157aead",
+    "detected_at": "2026-12-19T15:35:29+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM01aZ3hJVjM5SmlUNFZNRU9MMm5IV2ZtUGlrVWlybi1TTUJUMHhYUmlQTDVpaFJTWlFtYUJZWXZfYlNuTkFFanN4RHJSejBTTmQtZ0tKQWVLRGdWR3IwTUFsT1dfc1liSERkcFhjUE9wcm5HQUZheERZc1dyUkRXQTNNWDVZVTU4dHFz?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Old Catalunya Religió piece (Aug 2015): Cova de Sant Ignasi door opens to modern pilgrims",
+    "summary_en": "Catalunya Religió headline: \"The door of the Cova de Sant Ignasi opens 'to the pilgrims of the 21st century'\". The feed dates it 2015-08-01, so this is a stale resurfacing, not news.",
+    "source_text": "La porta de la Cova de Sant Ignasi s'obre \"als pelegrins del segle XXI\" - Catalunya Religió\n<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM01aZ3hJVjM5SmlUNFZNRU9MMm5IV2ZtUGlrVWlybi1TTUJUMHhYUmlQTDVpaFJTWlFtYUJZWXZfYlNuTkFFanN4RHJSejBTTmQtZ0tKQWVLRGdWR3IwTUFsT1dfc1liSERkcFhjUE9wcm5HQUZheERZc1dyUkRXQTNNWDVZVTU4dHFz?oc=5\" target=\"_blank\">La porta de la Cova de Sant Ignasi s'obre \"als pelegrins del segle XXI\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Religió</font>\n(Published by Catalunya Religió)\n(Feed publication date: 2015-08-01)",
+    "relevance": 3,
+    "notify": "quiet",
+    "is_new": true,
+    "publisher": "Catalunya Religió",
+    "publisher_url": "https://www.catalunyareligio.cat"
   }
 ]
