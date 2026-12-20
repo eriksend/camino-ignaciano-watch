@@ -1,31 +1,5 @@
 [
   {
-    "id": "eb503b5bd47d7a13",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Chris Lowney — books / Ignatian Way",
-    "url": "http://chrislowney.com/wp/books/",
-    "region": "whole",
-    "tier": "guide",
-    "lang": "en",
-    "title": "Chris Lowney Books Page — Generic Listing, No Camino-Specific Content",
-    "summary_en": "The Chris Lowney website bookshelf page contains only generic social media links and no Camino Ignaciano-specific information.",
-    "relevance": 4,
-    "is_new": false
-  },
-  {
-    "id": "5b3083fb358fc504",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Gronze — Camino Ignaciano (General)",
-    "url": "https://www.gronze.com/foros/general/camino-ignaciano-2",
-    "region": "whole",
-    "tier": "forum",
-    "lang": "es",
-    "title": "Gronze Forum: Camino Ignaciano Trail Tips, Accommodation, and Credentials",
-    "summary_en": "Forum pilgrims report the Camino Ignaciano is very uncrowded — typically only 1–2 other pilgrims encountered on the entire route. Stage 2 (Zumárraga to Arántzazu, 19–21 km) is the most demanding and requires carrying water and food. Pilgrim credentials can be purchased at Loyola/Azpeitia and municipalities offer free swimming pools to credentialed pilgrims in summer.",
-    "relevance": 44,
-    "is_new": false
-  },
-  {
     "id": "c4516d5c8f9bfc2e",
     "detected_at": "2026-06-26T14:42:30Z",
     "source_name": "Gronze — Información Camino Ignaciano (Otros Caminos)",
@@ -7654,7 +7628,7 @@
     "source_text": "Acuerdo para poner en marcha la modernización del Canal de Pinyana, que beneficiará a 1.300 regantes de Lleida y Alcarràs\nSegre\nLa actuación cuenta con un presupuesto total de 40 millones de euros",
     "relevance": 7,
     "notify": "quiet",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "951404973157aead",
@@ -7669,8 +7643,40 @@
     "source_text": "La porta de la Cova de Sant Ignasi s'obre \"als pelegrins del segle XXI\" - Catalunya Religió\n<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM01aZ3hJVjM5SmlUNFZNRU9MMm5IV2ZtUGlrVWlybi1TTUJUMHhYUmlQTDVpaFJTWlFtYUJZWXZfYlNuTkFFanN4RHJSejBTTmQtZ0tKQWVLRGdWR3IwTUFsT1dfc1liSERkcFhjUE9wcm5HQUZheERZc1dyUkRXQTNNWDVZVTU4dHFz?oc=5\" target=\"_blank\">La porta de la Cova de Sant Ignasi s'obre \"als pelegrins del segle XXI\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Catalunya Religió</font>\n(Published by Catalunya Religió)\n(Feed publication date: 2015-08-01)",
     "relevance": 3,
     "notify": "quiet",
-    "is_new": true,
+    "is_new": false,
     "publisher": "Catalunya Religió",
     "publisher_url": "https://www.catalunyareligio.cat"
+  },
+  {
+    "id": "c2c93289ac2b75ce",
+    "detected_at": "2026-12-20T15:35:38+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre: Lleida farmland prices rise; dryland averages €6,138/ha",
+    "summary_en": "Segre reports the average price of dryland (secano) farmland has risen to 6.138 euros per hectare, while irrigated land reaches 25.338 euros, with the only drop in nut-orchard plots. Agricultural market news with no bearing on the route or harvest timing.",
+    "source_text": "La superficie de secano incrementa su precio medio hasta los 6.138 euros por hectárea. Mientras que en el caso del regadío alcanza los 25.338 euros, con la única bajada en las fincas de frutos secos",
+    "relevance": 6,
+    "notify": "quiet",
+    "is_new": true
+  },
+  {
+    "id": "eb5f8d0a54232ba0",
+    "detected_at": "2026-12-20T15:35:38+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWjhVLXRlVVZuWW84T2ktUnd5bVR0anNXTTZyUWpMOVZxaUtQRHlBdkZDNGlKemo2THBzNnpJNlZuY25objlIR3JnLVhzMHpLS3NWR19YR0g0dFFjQXd1WDJkaFZhaUNWTlpteVhabTV4QzJHa0dpR3lMT1Y4ZlNYUUpkV3bSAYoBQVVfeXFMTmVnNUNkY0daWndJdHFMMG1sdEFqal9ndW9DUklBQll3TUVod21GVFhHazJ4ZDZlQWhwcjVBQ09IRnM4VVlmQlpuM0xydGloLWhod2w5RGpWRndpd0FhamN3S2xhYjF3RnRRX09jNm9KWi1jZ2lQcFpVVVVsaERidTFvRmUwSE82Nml3?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Regió7: 'L'escenari', new reception room for Ignatian pilgrims (2017 article, resurfaced)",
+    "summary_en": "Regió7 reports on 'L'escenari', a new reception room for Ignatian pilgrims. The feed publication date is 2017-02-01, so this is a stale resurfaced article, not current news.",
+    "source_text": "L'escenari, la nova sala d'acollida dels pelegrins ignasians - Regió7\n<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQWjhVLXRlVVZuWW84T2ktUnd5bVR0anNXTTZyUWpMOVZxaUtQRHlBdkZDNGlKemo2THBzNnpJNlZuY25objlIR3JnLVhzMHpLS3NWR19YR0g0dFFjQXd1WDJkaFZhaUNWTlpteVhabTV4QzJHa0dpR3lMT1Y4ZlNYUUpkV3bSAYoBQVVfeXFMTmVnNUNkY0daWndJdHFMMG1sdEFqal9ndW9DUklBQll3TUVod21GVFhHazJ4ZDZlQWhwcjVBQ09IRnM4VVlmQlpuM0xydGloLWhod2w5RGpWRndpd0FhamN3S2xhYjF3RnRRX09jNm9KWi1jZ2lQcFpVVVVsaERidTFvRmUwSE82Nml3?oc=5\" target=\"_blank\">L'escenari, la nova sala d'acollida dels pelegrins ignasians</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Regió7</font>\n(Published by Regió7)\n(Feed publication date: 2017-02-01)",
+    "relevance": 9,
+    "notify": "quiet",
+    "is_new": true,
+    "publisher": "Regió7",
+    "publisher_url": "https://www.regio7.cat"
   }
 ]
