@@ -1,31 +1,5 @@
 [
   {
-    "id": "2c6d31dbd8602e3e",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Marly Camino — Ignatian Camino",
-    "url": "https://marlycamino.com/camino/ignatian-camino/",
-    "region": "whole",
-    "tier": "tour",
-    "lang": "en",
-    "title": "Marly Camino Guided Ignatian Way Tour — 13 Days, 141 km, Pamplona to Barcelona",
-    "summary_en": "Marly Camino offers a 13-day guided Ignatian Camino covering 141 km from Pamplona to Barcelona at medium difficulty. The tour includes private hotel accommodation with en-suite bathrooms, all breakfasts and 5 dinners, a support vehicle, and caters to special diets.",
-    "relevance": 18,
-    "is_new": false
-  },
-  {
-    "id": "8299874a6ad32d75",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Camino Ignaciano MTB",
-    "url": "https://www.caminoignacianomtb.com/",
-    "region": "whole",
-    "tier": "tour",
-    "lang": "es",
-    "title": "Camino Ignaciano MTB Guided Cycling Tours — 9 to 12 Days with Luggage Transfer",
-    "summary_en": "GuiesBtt.cat offers guided mountain bike tours of the Camino Ignaciano in 9-, 10-, 11-, and 12-day formats with luggage transfers and half-board accommodation. The first stage is 67 km with 1,800 m elevation and the operators note it is very demanding in wet or winter conditions.",
-    "relevance": 10,
-    "is_new": false
-  },
-  {
     "id": "0edc65499a492996",
     "detected_at": "2026-06-26T14:42:30Z",
     "source_name": "Cova de Sant Ignasi — Notícies (Manresa)",
@@ -7670,7 +7644,7 @@
     "source_text": "Esta es la mejor manzana Golden y se produce a Bellaguarda",
     "relevance": 4,
     "notify": "quiet",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3d9cb1218cf10766",
@@ -7687,6 +7661,38 @@
     "notify": "quiet",
     "publisher": "Regió7",
     "publisher_url": "https://www.regio7.cat",
+    "is_new": false
+  },
+  {
+    "id": "41531c8a8456caec",
+    "detected_at": "2026-12-24T15:35:32+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre: WhatsApp-channel Christmas sticker promotion",
+    "summary_en": "Segre's agriculture page added a promotion saying Christmas stickers will be shared only on its WhatsApp channel on Christmas Day. There is no agricultural, harvest or route information.",
+    "source_text": "        ¡Entra!\nEl día de Navidad repartirem los stickers sólo al canal de SEGRE de WhatsApp. ¡Entra!",
+    "relevance": 0,
+    "notify": "quiet",
+    "is_new": true
+  },
+  {
+    "id": "a86164847e3081c7",
+    "detected_at": "2026-12-24T15:35:32+00:00",
+    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW1zdHRMeEVSanJLQV9idXg0b3ktTnJZa3pjSjFBbmRJOVA1RzdGSHdRTk8ycGdfcU9naW82NVhSNWZ0SkNfWnB4OVFMUGx6cFkza1ZwZmlwbXJfc2M1dWtYRTJJZG5mTlBUNHNpTXdhSngzRGpGUkQ3SXVoTHRsMk9NaVFnVTlXUVVHZVRDQXBWbW9LQl9KTHVTdkZvUEx0dTFBRVNpUGEtVDlkQTI5VUdqR3k5dnc?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "es",
+    "title": "EWTN News: 60 Spanish municipalities unite to promote the Camino Ignaciano",
+    "summary_en": "EWTN News carries a piece on 60 Spanish municipalities joining to promote the Camino Ignaciano from Loyola to Manresa. The feed dates it 2026-11-17, but the story originally dates from January 2025 and is already logged, so this is a stale resurfacing with no route or logistics detail.",
+    "source_text": "60 municipios españoles se unen para impulsar el Camino Ignaciano, de Loyola a Manresa - EWTN News\n<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW1zdHRMeEVSanJLQV9idXg0b3ktTnJZa3pjSjFBbmRJOVA1RzdGSHdRTk8ycGdfcU9naW82NVhSNWZ0SkNfWnB4OVFMUGx6cFkza1ZwZmlwbXJfc2M1dWtYRTJJZG5mTlBUNHNpTXdhSngzRGpGUkQ3SXVoTHRsMk9NaVFnVTlXUVVHZVRDQXBWbW9LQl9KTHVTdkZvUEx0dTFBRVNpUGEtVDlkQTI5VUdqR3k5dnc?oc=5\" target=\"_blank\">60 municipios españoles se unen para impulsar el Camino Ignaciano, de Loyola a Manresa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EWTN News</font>\n(Published by EWTN News)\n(Feed publication date: 2026-11-17)",
+    "relevance": 7,
+    "notify": "quiet",
+    "publisher": "EWTN News",
+    "publisher_url": "https://www.ewtnnews.com",
     "is_new": true
   }
 ]
