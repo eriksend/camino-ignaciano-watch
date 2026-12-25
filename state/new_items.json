@@ -1,24 +1,14 @@
 [
   {
-    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
-    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHByeWYxcjNqSWI3bGlGVG1PRFJfbExzZUdjU3dyRVNsdVRqbUtYTWR4Q3ppQzl4REVYZ1ZhVi04dzRYYWFqa3VHOE5yV1RwU2ZnSUthUUpZbXZyQmJVM2p6UHNKeF9lQl9JOHY2aHFORS1FNDBBcE5GYXpubm5nRVF3TXN3MFRhYmlOVUdKZVAxTGNTcXJRY3UwdEtlTXlCUVVsOE5EX3JpV1JWbWFBc201MU55dw?oc=5",
     "region": "catalonia",
-    "tier": "guide",
-    "lang": "es",
-    "weight": 1.4,
-    "notify": "quiet",
-    "text": "        ¡Entra!\nEl día de Navidad repartirem los stickers sólo al canal de SEGRE de WhatsApp. ¡Entra!"
-  },
-  {
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW1zdHRMeEVSanJLQV9idXg0b3ktTnJZa3pjSjFBbmRJOVA1RzdGSHdRTk8ycGdfcU9naW82NVhSNWZ0SkNfWnB4OVFMUGx6cFkza1ZwZmlwbXJfc2M1dWtYRTJJZG5mTlBUNHNpTXdhSngzRGpGUkQ3SXVoTHRsMk9NaVFnVTlXUVVHZVRDQXBWbW9LQl9KTHVTdkZvUEx0dTFBRVNpUGEtVDlkQTI5VUdqR3k5dnc?oc=5",
-    "region": "whole",
     "tier": "social",
-    "lang": "es",
+    "lang": "ca",
     "weight": 0.9,
     "notify": "quiet",
-    "publisher": "EWTN News",
-    "publisher_url": "https://www.ewtnnews.com",
-    "text": "60 municipios españoles se unen para impulsar el Camino Ignaciano, de Loyola a Manresa - EWTN News\n<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPbW1zdHRMeEVSanJLQV9idXg0b3ktTnJZa3pjSjFBbmRJOVA1RzdGSHdRTk8ycGdfcU9naW82NVhSNWZ0SkNfWnB4OVFMUGx6cFkza1ZwZmlwbXJfc2M1dWtYRTJJZG5mTlBUNHNpTXdhSngzRGpGUkQ3SXVoTHRsMk9NaVFnVTlXUVVHZVRDQXBWbW9LQl9KTHVTdkZvUEx0dTFBRVNpUGEtVDlkQTI5VUdqR3k5dnc?oc=5\" target=\"_blank\">60 municipios españoles se unen para impulsar el Camino Ignaciano, de Loyola a Manresa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EWTN News</font>\n(Published by EWTN News)\n(Feed publication date: 2026-11-17)"
+    "publisher": "Nova Tàrrega",
+    "publisher_url": "https://www.novatarrega.cat",
+    "text": "Tàrrega rep la visita dels pelegrins sirians que recorren el Camí Ignasià - Nova Tàrrega\n<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHByeWYxcjNqSWI3bGlGVG1PRFJfbExzZUdjU3dyRVNsdVRqbUtYTWR4Q3ppQzl4REVYZ1ZhVi04dzRYYWFqa3VHOE5yV1RwU2ZnSUthUUpZbXZyQmJVM2p6UHNKeF9lQl9JOHY2aHFORS1FNDBBcE5GYXpubm5nRVF3TXN3MFRhYmlOVUdKZVAxTGNTcXJRY3UwdEtlTXlCUVVsOE5EX3JpV1JWbWFBc201MU55dw?oc=5\" target=\"_blank\">Tàrrega rep la visita dels pelegrins sirians que recorren el Camí Ignasià</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nova Tàrrega</font>\n(Published by Nova Tàrrega)\n(Feed publication date: 2018-06-14)"
   }
 ]
