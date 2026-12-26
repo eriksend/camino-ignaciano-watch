@@ -1,19 +1,20 @@
 {
   "alerts": 0,
   "alfa_ok": true,
-  "alfa_run_at": "2026-12-25T15:35:17+00:00",
+  "alfa_run_at": "2026-12-26T15:35:34+00:00",
   "baselined": 0,
-  "changed_quiet": 9,
+  "changed_quiet": 16,
   "deferred": [],
   "deferred_items": 0,
   "failed": [
-    "Coge tu mochila — Camino Ignaciano"
+    "Coge tu mochila — Camino Ignaciano",
+    "Gipuzkoa — Camino Ignaciano (Aisialdi)"
   ],
   "fwi_ok": true,
-  "fwi_run_at": "2026-12-25T15:35:15+00:00",
+  "fwi_run_at": "2026-12-26T15:35:32+00:00",
   "new_items": 1,
-  "rebaselined": 7,
-  "run_at": "2026-12-25T15:34:58+00:00",
+  "rebaselined": 5,
+  "run_at": "2026-12-26T15:35:16+00:00",
   "skipped": 0,
   "sources_total": 50
 }

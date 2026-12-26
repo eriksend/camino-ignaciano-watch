@@ -1,18 +1,5 @@
 [
   {
-    "id": "cb76cfc82b5bad95",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Cova de Sant Ignasi — Visiting hours / activities",
-    "url": "https://www.covamanresa.cat/en/sanctuary-activities",
-    "region": "catalonia",
-    "tier": "official",
-    "lang": "en",
-    "title": "Cova de Sant Ignasi Visiting Hours — Spring/Summer 10am–1pm and 4pm–7pm",
-    "summary_en": "The Cave of Saint Ignatius in Manresa is open year-round (closed only Easter Monday and December 26). Spring/summer hours (March 1–October 31) are 10am–1pm and 4pm–7pm Monday–Saturday; Sundays 10–11am only. Daily Mass at 12:45pm (Monday–Saturday) runs from April 8th, excluding July 1–September 11.",
-    "relevance": 59,
-    "is_new": false
-  },
-  {
     "id": "f2311db28186f0a1",
     "detected_at": "2026-06-26T14:42:30Z",
     "source_name": "Històries Manresanes — Camí Ignasià (blog)",
@@ -7697,6 +7684,21 @@
     "notify": "quiet",
     "publisher": "Nova Tàrrega",
     "publisher_url": "https://www.novatarrega.cat",
+    "is_new": false
+  },
+  {
+    "id": "bfa2f6256317f823",
+    "detected_at": "2026-12-26T15:35:52+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre agriculture page re-listed in full: irrigation, avian flu, protests; no harvest news",
+    "summary_en": "The text reads like Segre's whole agriculture listing rather than an edit. Headlines include a €47.5 million tender for the first modernisation of the Urgell, poultry confinement in 60 Lleida municipalities and storm damage put at between 30 and 40% on olive farms in Segrià and Les Garrigues. Nothing on cereal-harvest timing, drought or the route.",
+    "source_text": "Agricultura y ganadería\nEl precio medio de la tierra en Lleida sube hasta los 12.438 euros por hectárea en 2025\nAcuerdo para poner en marcha la modernización del Canal de Pinyana, que beneficiará a 1.300 regantes de Lleida y Alcarràs\nSegre\nEl cultivo que se ha multiplicado por seis en Cataluña y que podría cambiar el futuro del campo de montaña\nAgricultura ordena confinar las aves de corral en 60 municipios leridanos\nAgricultura licita por 47,5 millones la primera modernización del Urgell\nAgricultura compensará el coste de los fertilizantes con una ayuda dotada de 2,17 millones de euros\nSegre\nEl campo, en su encrucijada\nUnió de Pagesos pide 23 permisos de fitosanitarios para poder utilizarlos en la campaña del año que viene\nAgricultura cifra entre el 30 y el 40% la afectación en fincas de olivo del Segrià y Les Garrigues por la tormenta del sábado\nSegre\nAgricultura ayudará a los campesinos afectados por las crisis del sector\nACN\nLa ganadería respira gracias al final de la huelga de mataderos\nEva M. Muruaga\n‘Uber’ rural para conectar profesionales agrarios y servicios con un ‘clic’\nAgricultura se desprende de silos que ‘heredó’ del Estado y los cede gratis a ayuntamientos\nPedro Nonay: «Lleida es el Silicon Valley del porcino y eso implica obligaciones»\nEva M. Muruaga\nDe fruta tropical a cultivo de Ponent: la fruta del dragón busca hacerse un hueco en la agricultura de Lleida\nACN\nEl invento pionero presentado al Agrobiotech: el robot humanoide para la poda autónoma de árboles\nSegre\nGaleria d'expositors de la segona edició de l’Agrobiotech Innovation Forum de Lleida\nGuía para reducir los trámites para construcciones agrarias\nAGRICULTURA\nLa segunda cosecha de maíz en Lleida, pendiente de la meteorología\nAgricultura pide \"calma y tranquilidad\" ante la presencia del virus shamonda en Girona\nACN\nAGRICULTURA\nTractorada de los payeses de las zepas si el Govern no activa las ayudas en 20 días\nE. BAYONA\nLos 11 casos de équidos con fiebre del Nilo en Almacelles se rebajan a uno, según Agricultura\nACN\nLos agricultores dicen \"basta\" desde el centro de Barcelona y reclaman \"medidas estructurales\" para salvar el sector\nOrdeig pide consenso ante las movilizaciones del sector agrario\nACN\nTractoradas desde Lleida por la movilización de este miércoles en Barcelona\nSegre\nLleida tiene 650 millones de huevos: la mitad de los producidos en Catalunya y donde más se comen del Estado\nUn centenar de tractores se moviliza en la ciudad de Lleida por la crisis del sector agrario\nSegre",
+    "relevance": 7,
+    "notify": "quiet",
     "is_new": true
   }
 ]

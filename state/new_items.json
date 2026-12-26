@@ -1,14 +1,12 @@
 [
   {
-    "source_name": "Google News — \"Camí Ignasià\" (CA)",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHByeWYxcjNqSWI3bGlGVG1PRFJfbExzZUdjU3dyRVNsdVRqbUtYTWR4Q3ppQzl4REVYZ1ZhVi04dzRYYWFqa3VHOE5yV1RwU2ZnSUthUUpZbXZyQmJVM2p6UHNKeF9lQl9JOHY2aHFORS1FNDBBcE5GYXpubm5nRVF3TXN3MFRhYmlOVUdKZVAxTGNTcXJRY3UwdEtlTXlCUVVsOE5EX3JpV1JWbWFBc201MU55dw?oc=5",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
     "region": "catalonia",
-    "tier": "social",
-    "lang": "ca",
-    "weight": 0.9,
+    "tier": "guide",
+    "lang": "es",
+    "weight": 1.4,
     "notify": "quiet",
-    "publisher": "Nova Tàrrega",
-    "publisher_url": "https://www.novatarrega.cat",
-    "text": "Tàrrega rep la visita dels pelegrins sirians que recorren el Camí Ignasià - Nova Tàrrega\n<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHByeWYxcjNqSWI3bGlGVG1PRFJfbExzZUdjU3dyRVNsdVRqbUtYTWR4Q3ppQzl4REVYZ1ZhVi04dzRYYWFqa3VHOE5yV1RwU2ZnSUthUUpZbXZyQmJVM2p6UHNKeF9lQl9JOHY2aHFORS1FNDBBcE5GYXpubm5nRVF3TXN3MFRhYmlOVUdKZVAxTGNTcXJRY3UwdEtlTXlCUVVsOE5EX3JpV1JWbWFBc201MU55dw?oc=5\" target=\"_blank\">Tàrrega rep la visita dels pelegrins sirians que recorren el Camí Ignasià</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nova Tàrrega</font>\n(Published by Nova Tàrrega)\n(Feed publication date: 2018-06-14)"
+    "text": "Agricultura y ganadería\nEl precio medio de la tierra en Lleida sube hasta los 12.438 euros por hectárea en 2025\nAcuerdo para poner en marcha la modernización del Canal de Pinyana, que beneficiará a 1.300 regantes de Lleida y Alcarràs\nSegre\nEl cultivo que se ha multiplicado por seis en Cataluña y que podría cambiar el futuro del campo de montaña\nAgricultura ordena confinar las aves de corral en 60 municipios leridanos\nAgricultura licita por 47,5 millones la primera modernización del Urgell\nAgricultura compensará el coste de los fertilizantes con una ayuda dotada de 2,17 millones de euros\nSegre\nEl campo, en su encrucijada\nUnió de Pagesos pide 23 permisos de fitosanitarios para poder utilizarlos en la campaña del año que viene\nAgricultura cifra entre el 30 y el 40% la afectación en fincas de olivo del Segrià y Les Garrigues por la tormenta del sábado\nSegre\nAgricultura ayudará a los campesinos afectados por las crisis del sector\nACN\nLa ganadería respira gracias al final de la huelga de mataderos\nEva M. Muruaga\n‘Uber’ rural para conectar profesionales agrarios y servicios con un ‘clic’\nAgricultura se desprende de silos que ‘heredó’ del Estado y los cede gratis a ayuntamientos\nPedro Nonay: «Lleida es el Silicon Valley del porcino y eso implica obligaciones»\nEva M. Muruaga\nDe fruta tropical a cultivo de Ponent: la fruta del dragón busca hacerse un hueco en la agricultura de Lleida\nACN\nEl invento pionero presentado al Agrobiotech: el robot humanoide para la poda autónoma de árboles\nSegre\nGaleria d'expositors de la segona edició de l’Agrobiotech Innovation Forum de Lleida\nGuía para reducir los trámites para construcciones agrarias\nAGRICULTURA\nLa segunda cosecha de maíz en Lleida, pendiente de la meteorología\nAgricultura pide \"calma y tranquilidad\" ante la presencia del virus shamonda en Girona\nACN\nAGRICULTURA\nTractorada de los payeses de las zepas si el Govern no activa las ayudas en 20 días\nE. BAYONA\nLos 11 casos de équidos con fiebre del Nilo en Almacelles se rebajan a uno, según Agricultura\nACN\nLos agricultores dicen \"basta\" desde el centro de Barcelona y reclaman \"medidas estructurales\" para salvar el sector\nOrdeig pide consenso ante las movilizaciones del sector agrario\nACN\nTractoradas desde Lleida por la movilización de este miércoles en Barcelona\nSegre\nLleida tiene 650 millones de huevos: la mitad de los producidos en Catalunya y donde más se comen del Estado\nUn centenar de tractores se moviliza en la ciudad de Lleida por la crisis del sector agrario\nSegre"
   }
 ]
