@@ -1,31 +1,5 @@
 [
   {
-    "id": "f2311db28186f0a1",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Històries Manresanes — Camí Ignasià (blog)",
-    "url": "https://www.historiesmanresanes.cat/",
-    "region": "catalonia",
-    "tier": "blog",
-    "lang": "ca",
-    "title": "Manresa's Eight Medieval City Gates — Remnants Pilgrims Can Visit Today",
-    "summary_en": "A May 2026 Catalan article describes Manresa's medieval fortifications, including eight city gates: Sobrerroca, Sant Domènec, Santa Llúcia, Sant Miquel, Valldaura, Sant Francesc, Galceran Andreu, and les Piques. Pilgrims arriving in Manresa can still visit preserved remnants including the Torre de Sobrerroca, walls at Plaça Europa, and the Muralla del Carme.",
-    "relevance": 14,
-    "is_new": false
-  },
-  {
-    "id": "a8c73a5619bf9472",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Gipuzkoa — Camino Ignaciano (Aisialdi)",
-    "url": "https://www.kulturweb.com/adm/ficha.asp?tipoficha=1&id=160137&que=557&L_Id=59&idioma=es",
-    "region": "basque",
-    "tier": "town",
-    "lang": "es",
-    "title": "Camino Ignaciano in Gipuzkoa — 7 Stages, 150 km, Most Rugged Section of the Route",
-    "summary_en": "Gipuzkoa's tourism guide lists the Camino Ignaciano as a 2026 year-round activity starting from the Santuario de Loiola in Azpeitia. The Basque section covers 7 stages and 150 km across six comarcas and is described as the most rugged stretch of the entire pilgrimage.",
-    "relevance": 18,
-    "is_new": false
-  },
-  {
     "id": "1f835cff7abd1f07",
     "detected_at": "2026-06-26T14:42:30Z",
     "source_name": "Google News — \"Camino Ignaciano\" (ES)",
@@ -7699,6 +7673,38 @@
     "source_text": "Agricultura y ganadería\nEl precio medio de la tierra en Lleida sube hasta los 12.438 euros por hectárea en 2025\nAcuerdo para poner en marcha la modernización del Canal de Pinyana, que beneficiará a 1.300 regantes de Lleida y Alcarràs\nSegre\nEl cultivo que se ha multiplicado por seis en Cataluña y que podría cambiar el futuro del campo de montaña\nAgricultura ordena confinar las aves de corral en 60 municipios leridanos\nAgricultura licita por 47,5 millones la primera modernización del Urgell\nAgricultura compensará el coste de los fertilizantes con una ayuda dotada de 2,17 millones de euros\nSegre\nEl campo, en su encrucijada\nUnió de Pagesos pide 23 permisos de fitosanitarios para poder utilizarlos en la campaña del año que viene\nAgricultura cifra entre el 30 y el 40% la afectación en fincas de olivo del Segrià y Les Garrigues por la tormenta del sábado\nSegre\nAgricultura ayudará a los campesinos afectados por las crisis del sector\nACN\nLa ganadería respira gracias al final de la huelga de mataderos\nEva M. Muruaga\n‘Uber’ rural para conectar profesionales agrarios y servicios con un ‘clic’\nAgricultura se desprende de silos que ‘heredó’ del Estado y los cede gratis a ayuntamientos\nPedro Nonay: «Lleida es el Silicon Valley del porcino y eso implica obligaciones»\nEva M. Muruaga\nDe fruta tropical a cultivo de Ponent: la fruta del dragón busca hacerse un hueco en la agricultura de Lleida\nACN\nEl invento pionero presentado al Agrobiotech: el robot humanoide para la poda autónoma de árboles\nSegre\nGaleria d'expositors de la segona edició de l’Agrobiotech Innovation Forum de Lleida\nGuía para reducir los trámites para construcciones agrarias\nAGRICULTURA\nLa segunda cosecha de maíz en Lleida, pendiente de la meteorología\nAgricultura pide \"calma y tranquilidad\" ante la presencia del virus shamonda en Girona\nACN\nAGRICULTURA\nTractorada de los payeses de las zepas si el Govern no activa las ayudas en 20 días\nE. BAYONA\nLos 11 casos de équidos con fiebre del Nilo en Almacelles se rebajan a uno, según Agricultura\nACN\nLos agricultores dicen \"basta\" desde el centro de Barcelona y reclaman \"medidas estructurales\" para salvar el sector\nOrdeig pide consenso ante las movilizaciones del sector agrario\nACN\nTractoradas desde Lleida por la movilización de este miércoles en Barcelona\nSegre\nLleida tiene 650 millones de huevos: la mitad de los producidos en Catalunya y donde más se comen del Estado\nUn centenar de tractores se moviliza en la ciudad de Lleida por la crisis del sector agrario\nSegre",
     "relevance": 7,
     "notify": "quiet",
+    "is_new": false
+  },
+  {
+    "id": "87548a5c1c9e9892",
+    "detected_at": "2026-12-27T15:35:48+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre: €370 million in aid unblocked for rain-fed olive and vine growers; no harvest news",
+    "summary_en": "Segre reports that 370 million euros in aid for olives and vines has been unblocked, covering rain-fed production in both cases, after a Supreme Court ruling in a case brought by Unión de Uniones. It also says cereal growers' barley income has fallen by more than 38% in three years. Nothing on harvest timing, crop stage or the route.",
+    "source_text": "AGRICULTURA\nDesbloqueadas ayudas de 370 millones para olivo y vid\nEva M. Muruaga\nSentencia del Tribunal Supremo tras un contencioso de Unión de Uniones. En ambos casos es para producciones de secano\nRedacció\nLos ingresos por cebada han bajado para el cerealista en tres años más de un 38%. Los productores de aceite de oliva afirman que el precio para el oleicultor está a niveles de hace dos décadas",
+    "relevance": 7,
+    "notify": "quiet",
+    "is_new": true
+  },
+  {
+    "id": "d56ae3abebc733bf",
+    "detected_at": "2026-12-27T15:35:48+00:00",
+    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZFZoTU5lWE1GS3VVMUZuVnhpeEx4eVdka3NQX3pZYTROdzN4SEVsUFpsMlFoZjBvdkxJalhfOXRBLTZRMWhSeWhDQ3E4VjZzWFp0OWVreUFaZUtVSFNzM05welNNZXROUzZ1M2RIQUM0R0dsblV5NmgtQlpRSklRNmR1NkZBLWpKYWJBMEVUa1FJb1V5emZQREF4cnlyNGpQWTlXenRlXzkta1A5NDR4NEpHY0tNTlVBTVNIMzMzbnVrMnltVnBwSXBPbXF2TWpPTFN3bVJIb1B3M1BMQ0JDaktZTVB0U3ZwZzRKYXRwamZwRFBudnR2cXQ2cTJ0b3IxaEY4SzN3dXrSAZYCQVVfeXFMTnBSNWRzbFNnblQ5OGVDNGNzU3A0cXJNbUFkUFE3cHlkT3NfT25ZSTJZSWV0NGY0R2d4RmU4SUVLOUVVbDI0RGVDUHpoRXZDdUR3SVpqV2p4VkNucHVWUmp1WGR1Q2xtUzhsZnd0X1lYbV8zOUUteDExSG5ycUM4MVNtRXRtVm1VVTJZcmZlcmJSTXhGelNuLU1kNUdtTG5BSkVQRkQ5UXZUa0dtZ2tWdmwyLWRLaUlTVjhjNW96TUg0Sy0yYVBfbmtBT2tVcFhQWTRDSFNLemZjdkN3SUxBRUE0Vk9OTS00Q3d1bG1OT2xJSmRUandaZEhTV3JQdTUtejhXeE54RjZCMERjZnRzbEgyMlh3UEE?oc=5",
+    "region": "whole",
+    "tier": "social",
+    "lang": "es",
+    "title": "Old La Vanguardia piece (Nov 2018): documentary 'El Camino Ignaciano en Euskadi'",
+    "summary_en": "La Vanguardia reports on the documentary 'El Camino Ignaciano en Euskadi', which goes through the stages of the route and champions its cultural value. The feed dates it 2018-11-28, so this is a stale resurfacing, not news.",
+    "source_text": "El documental 'El Camino Ignaciano en Euskadi' recorre las etapas de la ruta y reivindica su valor cultural - La Vanguardia\n<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZFZoTU5lWE1GS3VVMUZuVnhpeEx4eVdka3NQX3pZYTROdzN4SEVsUFpsMlFoZjBvdkxJalhfOXRBLTZRMWhSeWhDQ3E4VjZzWFp0OWVreUFaZUtVSFNzM05welNNZXROUzZ1M2RIQUM0R0dsblV5NmgtQlpRSklRNmR1NkZBLWpKYWJBMEVUa1FJb1V5emZQREF4cnlyNGpQWTlXenRlXzkta1A5NDR4NEpHY0tNTlVBTVNIMzMzbnVrMnltVnBwSXBPbXF2TWpPTFN3bVJIb1B3M1BMQ0JDaktZTVB0U3ZwZzRKYXRwamZwRFBudnR2cXQ2cTJ0b3IxaEY4SzN3dXrSAZYCQVVfeXFMTnBSNWRzbFNnblQ5OGVDNGNzU3A0cXJNbUFkUFE3cHlkT3NfT25ZSTJZSWV0NGY0R2d4RmU4SUVLOUVVbDI0RGVDUHpoRXZDdUR3SVpqV2p4VkNucHVWUmp1WGR1Q2xtUzhsZnd0X1lYbV8zOUUteDExSG5ycUM4MVNtRXRtVm1VVTJZcmZlcmJSTXhGelNuLU1kNUdtTG5BSkVQRkQ5UXZUa0dtZ2tWdmwyLWRLaUlTVjhjNW96TUg0Sy0yYVBfbmtBT2tVcFhQWTRDSFNLemZjdkN3SUxBRUE0Vk9OTS00Q3d1bG1OT2xJSmRUandaZEhTV3JQdTUtejhXeE54RjZCMERjZnRzbEgyMlh3UEE?oc=5\" target=\"_blank\">El documental 'El Camino Ignaciano en Euskadi' recorre las etapas de la ruta y reivindica su valor cultural</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">La Vanguardia</font>\n(Published by La Vanguardia)\n(Feed publication date: 2018-11-28)",
+    "relevance": 4,
+    "notify": "quiet",
+    "publisher": "La Vanguardia",
+    "publisher_url": "https://www.lavanguardia.com",
     "is_new": true
   }
 ]
