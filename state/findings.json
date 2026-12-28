@@ -1,18 +1,5 @@
 [
   {
-    "id": "1f835cff7abd1f07",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Google News — \"Camino Ignaciano\" (ES)",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVB6OW5kb0R5UGdCVGtFaHNSS0Q0ekRsLXFUUjc1Yk43ZDFMdGQ3cVA2UTMxLUpYOVdIdXJTYTRMaHoxSFQ1YnNaRkdydUt3U3JyYzU5djhSMmtWaHhXTFo5RnNCWXNUVnJzcFBTUDdjb0RfMkVDS2RfUFlWOWZrbUcxWlZ5NnhvWDVXWFY4RW5oWjBxRmtncnQyVmhwT3Rja19NUnZxVGZqYU5HcF9rQk9hbHF2MjdqbTVGRllrQjdFS0JqaXFGNjNhUmRlMVlHSEt4WS13?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "es",
-    "title": "Spanish Minister Visits Manresa: €2.7M Camino Ignaciano Rehabilitation Project",
-    "summary_en": "Spain's Minister of Industry and Tourism Jordi Hereu visited Manresa to review the Camino Ignaciano Rehabilitation Project, which has been allocated €2.7 million in funding. The project involves restoration and infrastructure improvements along the route.",
-    "relevance": 68,
-    "is_new": false
-  },
-  {
     "id": "4447103089d8dbfe",
     "detected_at": "2026-06-26T14:42:30Z",
     "source_name": "Google News — \"Ignatian Camino\" (EN)",
@@ -7688,7 +7675,7 @@
     "source_text": "AGRICULTURA\nDesbloqueadas ayudas de 370 millones para olivo y vid\nEva M. Muruaga\nSentencia del Tribunal Supremo tras un contencioso de Unión de Uniones. En ambos casos es para producciones de secano\nRedacció\nLos ingresos por cebada han bajado para el cerealista en tres años más de un 38%. Los productores de aceite de oliva afirman que el precio para el oleicultor está a niveles de hace dos décadas",
     "relevance": 7,
     "notify": "quiet",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "d56ae3abebc733bf",
@@ -7705,6 +7692,21 @@
     "notify": "quiet",
     "publisher": "La Vanguardia",
     "publisher_url": "https://www.lavanguardia.com",
+    "is_new": false
+  },
+  {
+    "id": "042f9c597251111b",
+    "detected_at": "2026-12-28T15:35:02+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre: roe deer and wild boar ravage Mediterranean olive garden in Barcedana (Jussà)",
+    "summary_en": "Segre reports that thousands of large herbivores and wild boar are increasing pressure on farmland in the Jussà, with roe deer and boar ravaging a garden of Mediterranean olive trees in Barcedana. Nothing on cereal-harvest timing or the route.",
+    "source_text": "BIODIVERSIDAD\nCorzos y jabalíes arrasan el jardín de olivos mediterráneos de Barcedana\nE. BAYONA\nMiles de grandes herbívoros y puercos silvestres disparan la presión sobre el campo en el Jussà",
+    "relevance": 4,
+    "notify": "quiet",
     "is_new": true
   }
 ]
