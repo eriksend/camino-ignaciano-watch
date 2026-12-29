@@ -1,32 +1,5 @@
 [
   {
-    "id": "4447103089d8dbfe",
-    "detected_at": "2026-06-26T14:42:30Z",
-    "source_name": "Google News — \"Ignatian Camino\" (EN)",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcXBlWUJNTVRzQ1hieTVGZzJqT0d4M2c2dkNXQVFGdkw2cHhmdlQtUmMzdzdPSjFrYVEwRlB4VnpuTEtyZVNjZ3BLOXFXcEdfVkMyeXNDVWpKZ3RzZ2VySmpUVndWcXJWalZtcGxPVnJ3YW1oclRZNGxlUmVSQkluMzlobUlhcGlTSS1BQ0FLWk5fSWN3akZtaTFlUGFBczjSAZ8BQVVfeXFMUHFwZVlCTU1Uc0NYYnk1Rmcyak9HeDNnNnZDV0FRRnZMNnB4ZnZULVJjM3c3T0oxa2FRMEZQeFZ6bkxLcmVTY2dwSzlxV3BHX1ZDMnlzQ1VqSmd0c2dlckpqVFZ3VnFyVmpWbXBsT1Zyd2FtaHJUWTRsZVJlUkJJbjM5aG1JYXBpU0ktQUNBS1pOX0ljd2pGbWkxZVBhQXM4?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "es",
-    "title": "Documentary 'El Camino Ignaciano' to Premiere at Vatican Film Library",
-    "summary_en": "According to Vida Nueva, a documentary titled 'El Camino Ignaciano' has begun a run at the Filmoteca Vaticana (Vatican Film Library). No further details about content or a broader screening schedule are available in the news snippet.",
-    "relevance": 14,
-    "is_new": false
-  },
-  {
-    "id": "696931ccbf0c4256",
-    "detected_at": "2026-06-27T14:34:38Z",
-    "source_name": "Google News — \"Ignatian Camino\" (EN)",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zck9ONnY1ZUpQdnlRbTJjYzhBSTY1Y2hRblBRNVdFak1ZSy1UMW1xVFZsQWllVVJibG1PbnV3TkY0dklGeUJJLVpVVTJZRVEtSWFOTGRrNmp2NWFIZE44cUxDc2xHWjkzSkVoS0tqRmQ?oc=5",
-    "region": "whole",
-    "tier": "social",
-    "lang": "en",
-    "title": "St Aloysius College Mangaluru Workshop for Student Representatives",
-    "summary_en": "A Jesuit-affiliated PU college in Mangaluru, India held a workshop for student representatives. This result appeared in a Google News feed for \"Ignatian Camino\" due to the Jesuit connection but is entirely unrelated to the pilgrimage route.",
-    "source_text": "Mangaluru: St Aloysius PU College conducts workshop for student representatives - Daijiworld\n<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE4zck9ONnY1ZUpQdnlRbTJjYzhBSTY1Y2hRblBRNVdFak1ZSy1UMW1xVFZsQWllVVJibG1PbnV3TkY0dklGeUJJLVpVVTJZRVEtSWFOTGRrNmp2NWFIZE44cUxDc2xHWjkzSkVoS0tqRmQ?oc=5\" target=\"_blank\">Mangaluru: St Aloysius PU College conducts workshop for student representatives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daijiworld</font>",
-    "relevance": 0,
-    "is_new": false
-  },
-  {
     "id": "409cc819ecc5879e",
     "detected_at": "2026-06-28T14:40:42Z",
     "source_name": "Camino Ignaciano — Inicio (ES)",
@@ -7707,6 +7680,38 @@
     "source_text": "BIODIVERSIDAD\nCorzos y jabalíes arrasan el jardín de olivos mediterráneos de Barcedana\nE. BAYONA\nMiles de grandes herbívoros y puercos silvestres disparan la presión sobre el campo en el Jussà",
     "relevance": 4,
     "notify": "quiet",
+    "is_new": false
+  },
+  {
+    "id": "3e7a97c26eac4059",
+    "detected_at": "2026-12-29T15:35:22+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre: Lleida has lost 30% of its farmers since 2008; no harvest news",
+    "summary_en": "Segre (via ACN) reports that Lleida has lost 30% of its arable and livestock farmers since 2008, which the sector calls \"alarming\"; it is asking for \"structural\" measures to reverse the trend. Nothing here bears on harvest timing or the route.",
+    "source_text": "Lleida pierde un 30% de agricultores y ganaderos desde 2008 y el sector lo ve \"alarmante\"\nACN\nPiden medidas \"estructurales\" para revertirlo",
+    "relevance": 4,
+    "notify": "quiet",
+    "is_new": true
+  },
+  {
+    "id": "b665a977d39f5eeb",
+    "detected_at": "2026-12-29T15:35:22+00:00",
+    "source_name": "Google News — \"Camí Ignasià\" (CA)",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOTVaWHpwbVZQQ29PcmVaLURLSW9iYnkzdmgyS0xiVUlZczNlb056Nm1Xb1RFR1plMDVhM0dSaVpZc2xKWGRCZEk4NTdBWjI5a0pfYTdyM2VzUHktZ1E4NUVpYkFXV25PU3FrS3p2VkNhaUdsUjVrRUU1eUxNLU9xTl85RF9Id2V5MFBGUHY4WVR3S3NZZ0RvZmZOWENSNldGTlZJTWVFdGpDTmtYOHFVV0RQM1UtbmhraHJ4RzVHY3FJY3FxQVc1THo5X3BNdTZOUmp3clRwVGNfMmE3MHc?oc=5",
+    "region": "catalonia",
+    "tier": "social",
+    "lang": "ca",
+    "title": "Nació Digital (stale, July 2025): Pla de Lluna full-moon event at Castellbell i el Vilar",
+    "summary_en": "Old item resurfaced by Google News (feed date 2025-07-11). Nació Digital reported on the full moon and Montserrat shining again at Castellbell i el Vilar with the Pla de Lluna. Not new information for planning the walk.",
+    "source_text": "La lluna plena i Montserrat tornen a brillar a Castellbell i el Vilar amb el Pla de Lluna - Nació Digital\n<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOTVaWHpwbVZQQ29PcmVaLURLSW9iYnkzdmgyS0xiVUlZczNlb056Nm1Xb1RFR1plMDVhM0dSaVpZc2xKWGRCZEk4NTdBWjI5a0pfYTdyM2VzUHktZ1E4NUVpYkFXV25PU3FrS3p2VkNhaUdsUjVrRUU1eUxNLU9xTl85RF9Id2V5MFBGUHY4WVR3S3NZZ0RvZmZOWENSNldGTlZJTWVFdGpDTmtYOHFVV0RQM1UtbmhraHJ4RzVHY3FJY3FxQVc1THo5X3BNdTZOUmp3clRwVGNfMmE3MHc?oc=5\" target=\"_blank\">La lluna plena i Montserrat tornen a brillar a Castellbell i el Vilar amb el Pla de Lluna</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nació Digital</font>\n(Published by Nació Digital)\n(Feed publication date: 2025-07-11)",
+    "relevance": 5,
+    "notify": "quiet",
+    "publisher": "Nació Digital",
+    "publisher_url": "https://naciodigital.cat",
     "is_new": true
   }
 ]
