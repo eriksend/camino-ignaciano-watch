@@ -1,19 +1,5 @@
 [
   {
-    "id": "409cc819ecc5879e",
-    "detected_at": "2026-06-28T14:40:42Z",
-    "source_name": "Camino Ignaciano — Inicio (ES)",
-    "url": "https://caminoignaciano.org/",
-    "region": "whole",
-    "tier": "official",
-    "lang": "es",
-    "title": "Camino Ignaciano official site announces 2029 Jubilee Year",
-    "summary_en": "The official Camino Ignaciano homepage promotes the upcoming 2029 Jubilee Year celebration along the full route. The page lists all 27 main stages from Loyola/Azpeitia to Manresa and the extended extension to Rome. No new route or accommodation changes are noted.",
-    "source_text": "Camino Ignaciano – Camino Ignaciano Camino Ignaciano Camí Ignasià Inaziotar Bidea Camiño Ignaziano 00 Días 00 Horas 00 Minutos 00 Segundos ¡Vive el próximo jubileo del Camino Ignaciano en 2029! El camino Recreamos el camino que el caballero Ignacio de Loyola recorrió en 1522 desde Loyola hasta la ciudad de Manresa. Preparación ¿Cómo prepararte para el camino? Aquí tienes una serie de consejos que harán más fácil y llevadero el camino. Etapas Un camino que parte de tierras vascas y pasa por la Rioja, Navarra y Aragón hasta tierras catalanas acabando en Manresa. con Ignacio Peregrinando por la vida. Los Ejercicios Espirituales y la peregrinación en el Camino Ignaciano. oficina Experiencias, actividades, agencias, credenciales, asociaciones, camino del respeto… LAS ETAPAS Loyola Euskadi Loyola Loyola - Zumárraga Euskadi 18,2 km 1 Zumárraga - Arantzazu Euskadi 21,4 km 2 Arantzazu - Araia Euskadi 18 km 3 Araia - Alda Euskadi 22 km 4 Alda - Genevilla Euskadi 18,5 km 5 Genevilla – Laguardia Euskadi 27,3 km 6 Laguardia – Navarrete La Rioja 19,6 km 7 Navarrete – Logroño La Rioja 13 km 8 Logroño – Alcanadre La Rioja 30,6 km 9 Alcanadre – Calahorra La Rioja 21,5 km 10 Calahorra – Alfaro La Rioja 25,6 km 11 Alfaro – Tudela Navarra 25,6 km 12 Tudela – Gallur Navarra 39,3 km 13 Gallur – Alagón Aragón 21,7 km 14 Alagón – Zaragoza Aragón 30,5 km 15 Zaragoza – Fuentes de Ebro Aragón 30,2 km 16 Fuentes de Ebro – Venta de Santa Lucía Aragón 29,6 km 17 Venta de Santa Lucía – Bujaraloz Aragón 21,3 km 18 Bujaraloz – Candasnos Aragón 21 km 19 Candasnos – Fraga Aragón 26,8 km 20 Fraga – Lleida Cataluña 33 km 21 Lleida – Palau d'Anglesola Cataluña 25,7 km 22 Palau d'Anglesola – Verdú Cataluña 24,7 km 23 Verdú – Cervera Cataluña 17 km 24 Cervera – Igualada Cataluña 38,6 km 25 Igualada – Montserrat Cataluña 27 km 26 Montserrat – Manresa Cataluña 24,6 km 27 Manresa - Cataluña Manresa Manresa – Terrasa Cataluña 48 Kms / 34,5Kms 28 Terrasa – Barcelona Cataluña 27 km 29 Roma – Ignaciana Italia 3,4 km 35 Barcelona - Sutri Italia 907 km 30 Sutri – Campagnano Italia 24,7 km 31 Campagnano – La Storta Italia 22,7 km 32 La Storta – Roma Italia 19,6 km 33 Roma – 7 iglesias Italia 20 km 34 ACTUALIDAD Informe de Evolución 2025 Caminando con Ignacio, ¡de España a Italia! Búsqueda del tesoro en el Camino Ignaciano Con el Padre General tras el Camino Ignaciano El libro completo de la peregrinación ignaciana Caminando con Ignacio, desde España a Italia El camino Ignaciano en vídeo comprar buy comprar comprar comprar acheter acheter buy buy kaufen acquista comprar comprar buy buy Esta página utiliza cookies. Para continuar navegando debes aceptarlas así como la política de privacidad y el aviso legal Ajustes Aceptar Privacy & Cookies Policy Cerrar Privacidad Esta página web utiliza Google Analytics para poder ver de forma anónima el uso que tenéis de la página y así ir mejorándola. Por supuesto solo con tu consentimiento. Necessary Necessary Siempre activado Sin estas cookies la web no funciona. Con estas no recogemos información personal GUARDAR Y ACEPTAR",
-    "relevance": 28,
-    "is_new": false
-  },
-  {
     "id": "be48256471cca4e3",
     "detected_at": "2026-06-28T14:40:42Z",
     "source_name": "Camino Ignaciano — Home (EN)",
@@ -7695,7 +7681,7 @@
     "source_text": "Lleida pierde un 30% de agricultores y ganaderos desde 2008 y el sector lo ve \"alarmante\"\nACN\nPiden medidas \"estructurales\" para revertirlo",
     "relevance": 4,
     "notify": "quiet",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "b665a977d39f5eeb",
@@ -7712,6 +7698,21 @@
     "notify": "quiet",
     "publisher": "Nació Digital",
     "publisher_url": "https://naciodigital.cat",
+    "is_new": false
+  },
+  {
+    "id": "cf67a98ffbc39140",
+    "detected_at": "2026-12-30T15:35:37+00:00",
+    "source_name": "Segre — Agricultura y ganadería (Lleida harvest reporting)",
+    "url": "https://www.segre.com/es/agricultura-ganaderia/",
+    "region": "catalonia",
+    "tier": "guide",
+    "lang": "es",
+    "title": "Segre: irrigators seek about €4M from Nuclear Fund for modernisation; no harvest news",
+    "summary_en": "Segre reports that irrigation communities are requesting about 4 million euros from the Nuclear Fund for modernisation and water efficiency. A total of 23 projects in Lleida, Terres de l'Ebre and Camp de Tarragona are seeking to cover up to 95% of the investment. Nothing here concerns the route or harvest timing.",
+    "source_text": "Las comunidades de regantes piden cerca de 4 millones del Fondo Nuclear para su modernización y eficiencia hídrica\nUn total de 23 proyectos en Lleida, las Tierras del Ebro y el Campo de Tarragona optan a cubrir hasta el 95% de la inversión",
+    "relevance": 6,
+    "notify": "quiet",
     "is_new": true
   }
 ]
